@@ -1,0 +1,90 @@
+{
+ "C": 12160.6772,
+ "k_per_1000s": 5.786,
+ "finish_offset": 10324.067,
+ "margin_s": 20.0,
+ "corner_max": 1885,
+ "windows": {
+  "P1": {
+   "role": "relay_dev",
+   "finish": [
+    3720,
+    3780
+   ],
+   "corner": [
+    1782,
+    1882
+   ],
+   "corner_raw": [
+    1782.13,
+    1881.78
+   ],
+   "travel_pred": [
+    81.3,
+    81.6
+   ],
+   "gun": [
+    14044.067,
+    14104.067
+   ],
+   "clips": {
+    "corner": "tpej_1782",
+    "finish": "tpe2j_3720"
+   }
+  },
+  "tune": {
+   "role": "relay_tune",
+   "finish": [
+    2700,
+    3000
+   ],
+   "corner": [
+    768,
+    1107
+   ],
+   "corner_raw": [
+    768.03,
+    1106.3
+   ],
+   "travel_pred": [
+    75.4,
+    77.1
+   ],
+   "gun": [
+    13024.067,
+    13324.067
+   ],
+   "clips": {
+    "corner": "tpej_768",
+    "finish": "tpe2j_2700"
+   }
+  },
+  "test": {
+   "role": "relay_test",
+   "finish": [
+    3300,
+    3600
+   ],
+   "corner": [
+    1364,
+    1703
+   ],
+   "corner_raw": [
+    1364.56,
+    1702.83
+   ],
+   "travel_pred": [
+    78.8,
+    80.6
+   ],
+   "gun": [
+    13624.067,
+    13924.067
+   ],
+   "clips": {
+    "corner": "tpej_1364",
+    "finish": "tpe2j_3300"
+   }
+  }
+ }
+}

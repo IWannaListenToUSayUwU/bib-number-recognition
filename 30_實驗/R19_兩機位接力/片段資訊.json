@@ -1,0 +1,80 @@
+{
+ "tpej_1782": {
+  "sha256": "51cf3084f2a5f10b411de12f273da01c919ca666a9f34ab698a92152e95c6072",
+  "source": "【4k】2022年台北馬拉松 全馬終點前最後轉角 四小時以內完賽跑友 [54_38-1_32_11].mp4",
+  "start_s": 1782,
+  "end_s": 1882,
+  "window": "P1",
+  "role": "relay_dev",
+  "width": 1920,
+  "height": 1012,
+  "fps": "30/1",
+  "frames": 3000,
+  "duration": 100.0
+ },
+ "tpe2j_3720": {
+  "sha256": "12132e63a88f500547302a406049ad36f8cd023b9d5a8ed97283dbbcc48bcf85",
+  "source": "【賽事精華】 台北馬最完整全馬終點衝線時刻  快找找看你在哪裡 ! [15_48-1_54_49].mp4",
+  "start_s": 3720,
+  "end_s": 3780,
+  "window": "P1",
+  "role": "relay_dev",
+  "width": 1920,
+  "height": 1080,
+  "fps": "30/1",
+  "frames": 1800,
+  "duration": 60.0
+ },
+ "tpej_768": {
+  "sha256": "d16a2b861cc144d13572a3f79769d9cb18486abf96459f668a83694ffbfdf366",
+  "source": "【4k】2022年台北馬拉松 全馬終點前最後轉角 四小時以內完賽跑友 [54_38-1_32_11].mp4",
+  "start_s": 768,
+  "end_s": 1107,
+  "window": "tune",
+  "role": "relay_tune",
+  "width": 1920,
+  "height": 1012,
+  "fps": "30/1",
+  "frames": 10170,
+  "duration": 339.0
+ },
+ "tpe2j_2700": {
+  "sha256": "f06d6a569d9305cf05df66d41d7ea0241bab97175e7b4ba6f97648b62612e97e",
+  "source": "【賽事精華】 台北馬最完整全馬終點衝線時刻  快找找看你在哪裡 ! [15_48-1_54_49].mp4",
+  "start_s": 2700,
+  "end_s": 3000,
+  "window": "tune",
+  "role": "relay_tune",
+  "width": 1920,
+  "height": 1080,
+  "fps": "30/1",
+  "frames": 9000,
+  "duration": 300.0
+ },
+ "tpej_1364": {
+  "sha256": "2c754940ae6471398b70b6fc999ca115d1b34febbc09d87c290c6beec5962cfc",
+  "source": "【4k】2022年台北馬拉松 全馬終點前最後轉角 四小時以內完賽跑友 [54_38-1_32_11].mp4",
+  "start_s": 1364,
+  "end_s": 1703,
+  "window": "test",
+  "role": "relay_test",
+  "width": 1920,
+  "height": 1012,
+  "fps": "30/1",
+  "frames": 10170,
+  "duration": 339.0
+ },
+ "tpe2j_3300": {
+  "sha256": "3d7cc297d7dcaa29957719efb0a465bb5d27951457f3cd6fc029c26792694afe",
+  "source": "【賽事精華】 台北馬最完整全馬終點衝線時刻  快找找看你在哪裡 ! [15_48-1_54_49].mp4",
+  "start_s": 3300,
+  "end_s": 3600,
+  "window": "test",
+  "role": "relay_test",
+  "width": 1920,
+  "height": 1080,
+  "fps": "30/1",
+  "frames": 9000,
+  "duration": 300.0
+ }
+}

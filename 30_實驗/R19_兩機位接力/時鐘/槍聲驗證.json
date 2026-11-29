@@ -1,0 +1,50 @@
+{
+ "C": 12160.6772,
+ "n_total": 258,
+ "n_kept": 249,
+ "outlier_rule": "|travel − 中位數| ≤ 30 秒",
+ "per_clip": {
+  "tpe_A_300": {
+   "n": 91,
+   "travel_median": 71.6,
+   "travel_MAD": 3.2,
+   "finish_median_s": 12558,
+   "ratio_travel_over_finish": 5.688
+  },
+  "tpe_B_1200": {
+   "n": 57,
+   "travel_median": 78.6,
+   "travel_MAD": 4.2,
+   "finish_median_s": 13476,
+   "ratio_travel_over_finish": 5.836
+  },
+  "tpe_C_600": {
+   "n": 35,
+   "travel_median": 76.0,
+   "travel_MAD": 5.2,
+   "finish_median_s": 12866,
+   "ratio_travel_over_finish": 5.914
+  },
+  "tpe_D_1800": {
+   "n": 66,
+   "travel_median": 81.4,
+   "travel_MAD": 6.1,
+   "finish_median_s": 14074,
+   "ratio_travel_over_finish": 5.771
+  }
+ },
+ "linear": {
+  "k_per_1000s": 5.883,
+  "intercept_c": -0.6,
+  "intercept_95CI": [
+   -18.8,
+   19.4
+  ]
+ },
+ "proportional": {
+  "k_per_1000s": 5.786,
+  "resid_median": 0.0,
+  "implied_distance_m_at_avg_pace": 244.0
+ },
+ "note": "截距＝疊字時間和槍聲時間的常數差（若有）。逐筆對照只留本機（官方對照/）。"
+}
