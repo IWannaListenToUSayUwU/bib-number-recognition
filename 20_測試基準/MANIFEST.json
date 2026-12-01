@@ -347,12 +347,15 @@
     "clock_at_t0": 24568.0,
     "clock_at_t0_hms": "06:49:28.000",
     "offset_vs_filename": 0.0,
-    "note": "檔名時間（未校正：要等 5.5K／10.5K 分段時間驗證）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間（地墊動作量對官方通過時間互相關驗證，差 ≤ 1 秒，r20_clock_motion.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "5.5K",
-   "n_official": null,
-   "n_official_by_cat": null,
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "n_official": 2,
+   "n_official_by_cat": {
+    "21K": 2
+   },
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_P1a",
    "race": "kaoji2026"
   },
@@ -373,12 +376,15 @@
     "clock_at_t0": 24832.2,
     "clock_at_t0_hms": "06:53:52.200",
     "offset_vs_filename": 0.0,
-    "note": "檔名時間（未校正：要等 5.5K／10.5K 分段時間驗證）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間（地墊動作量對官方通過時間互相關驗證，差 ≤ 1 秒，r20_clock_motion.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "5.5K",
-   "n_official": null,
-   "n_official_by_cat": null,
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "n_official": 4,
+   "n_official_by_cat": {
+    "21K": 4
+   },
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_P1",
    "race": "kaoji2026"
   },
@@ -399,12 +405,16 @@
     "clock_at_t0": 24868.0,
     "clock_at_t0_hms": "06:54:28.000",
     "offset_vs_filename": 0.0,
-    "note": "檔名時間（未校正：要等 5.5K／10.5K 分段時間驗證）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間（地墊動作量對官方通過時間互相關驗證，差 ≤ 1 秒，r20_clock_motion.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "5.5K",
-   "n_official": null,
-   "n_official_by_cat": null,
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "n_official": 92,
+   "n_official_by_cat": {
+    "21K": 91,
+    "11K": 1
+   },
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_P1",
    "race": "kaoji2026"
   },
@@ -425,12 +435,16 @@
     "clock_at_t0": 25168.0,
     "clock_at_t0_hms": "06:59:28.000",
     "offset_vs_filename": 0.0,
-    "note": "檔名時間（未校正：要等 5.5K／10.5K 分段時間驗證）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間（地墊動作量對官方通過時間互相關驗證，差 ≤ 1 秒，r20_clock_motion.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "5.5K",
-   "n_official": null,
-   "n_official_by_cat": null,
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "n_official": 125,
+   "n_official_by_cat": {
+    "21K": 116,
+    "11K": 9
+   },
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_P1",
    "race": "kaoji2026"
   },
@@ -451,12 +465,16 @@
     "clock_at_t0": 25468.0,
     "clock_at_t0_hms": "07:04:28.000",
     "offset_vs_filename": 0.0,
-    "note": "檔名時間（未校正：要等 5.5K／10.5K 分段時間驗證）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間（地墊動作量對官方通過時間互相關驗證，差 ≤ 1 秒，r20_clock_motion.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "5.5K",
-   "n_official": null,
-   "n_official_by_cat": null,
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "n_official": 190,
+   "n_official_by_cat": {
+    "21K": 153,
+    "11K": 37
+   },
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_P1",
    "race": "kaoji2026"
   },
@@ -477,12 +495,16 @@
     "clock_at_t0": 25768.0,
     "clock_at_t0_hms": "07:09:28.000",
     "offset_vs_filename": 0.0,
-    "note": "檔名時間（未校正：要等 5.5K／10.5K 分段時間驗證）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間（地墊動作量對官方通過時間互相關驗證，差 ≤ 1 秒，r20_clock_motion.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "5.5K",
-   "n_official": null,
-   "n_official_by_cat": null,
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "n_official": 256,
+   "n_official_by_cat": {
+    "21K": 180,
+    "11K": 76
+   },
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_P1",
    "race": "kaoji2026"
   },
@@ -503,12 +525,16 @@
     "clock_at_t0": 26068.0,
     "clock_at_t0_hms": "07:14:28.000",
     "offset_vs_filename": 0.0,
-    "note": "檔名時間（未校正：要等 5.5K／10.5K 分段時間驗證）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間（地墊動作量對官方通過時間互相關驗證，差 ≤ 1 秒，r20_clock_motion.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "5.5K",
-   "n_official": null,
-   "n_official_by_cat": null,
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "n_official": 202,
+   "n_official_by_cat": {
+    "21K": 91,
+    "11K": 111
+   },
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_P1",
    "race": "kaoji2026"
   },
@@ -529,12 +555,16 @@
     "clock_at_t0": 26369.0,
     "clock_at_t0_hms": "07:19:29.000",
     "offset_vs_filename": 0.0,
-    "note": "檔名時間（未校正：要等 5.5K／10.5K 分段時間驗證）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間（地墊動作量對官方通過時間互相關驗證，差 ≤ 1 秒，r20_clock_motion.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "5.5K",
-   "n_official": null,
-   "n_official_by_cat": null,
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "n_official": 211,
+   "n_official_by_cat": {
+    "21K": 48,
+    "11K": 163
+   },
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_P1",
    "race": "kaoji2026"
   },
@@ -555,12 +585,16 @@
     "clock_at_t0": 26668.0,
     "clock_at_t0_hms": "07:24:28.000",
     "offset_vs_filename": 0.0,
-    "note": "檔名時間（未校正：要等 5.5K／10.5K 分段時間驗證）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間（地墊動作量對官方通過時間互相關驗證，差 ≤ 1 秒，r20_clock_motion.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "5.5K",
-   "n_official": null,
-   "n_official_by_cat": null,
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "n_official": 182,
+   "n_official_by_cat": {
+    "21K": 26,
+    "11K": 156
+   },
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_P1",
    "race": "kaoji2026"
   },
@@ -581,12 +615,16 @@
     "clock_at_t0": 26968.0,
     "clock_at_t0_hms": "07:29:28.000",
     "offset_vs_filename": 0.0,
-    "note": "檔名時間（未校正：要等 5.5K／10.5K 分段時間驗證）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間（地墊動作量對官方通過時間互相關驗證，差 ≤ 1 秒，r20_clock_motion.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "5.5K",
-   "n_official": null,
-   "n_official_by_cat": null,
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "n_official": 137,
+   "n_official_by_cat": {
+    "21K": 7,
+    "11K": 130
+   },
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_P1",
    "race": "kaoji2026"
   },
@@ -607,12 +645,16 @@
     "clock_at_t0": 27268.0,
     "clock_at_t0_hms": "07:34:28.000",
     "offset_vs_filename": 0.0,
-    "note": "檔名時間（未校正：要等 5.5K／10.5K 分段時間驗證）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間（地墊動作量對官方通過時間互相關驗證，差 ≤ 1 秒，r20_clock_motion.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "5.5K",
-   "n_official": null,
-   "n_official_by_cat": null,
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "n_official": 100,
+   "n_official_by_cat": {
+    "21K": 5,
+    "11K": 95
+   },
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_P1",
    "race": "kaoji2026"
   },
@@ -633,12 +675,16 @@
     "clock_at_t0": 27569.0,
     "clock_at_t0_hms": "07:39:29.000",
     "offset_vs_filename": 0.0,
-    "note": "檔名時間（未校正：要等 5.5K／10.5K 分段時間驗證）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間（地墊動作量對官方通過時間互相關驗證，差 ≤ 1 秒，r20_clock_motion.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "5.5K",
-   "n_official": null,
-   "n_official_by_cat": null,
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "n_official": 64,
+   "n_official_by_cat": {
+    "21K": 1,
+    "11K": 63
+   },
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_P1",
    "race": "kaoji2026"
   },
@@ -659,12 +705,15 @@
     "clock_at_t0": 27869.0,
     "clock_at_t0_hms": "07:44:29.000",
     "offset_vs_filename": 0.0,
-    "note": "檔名時間（未校正：要等 5.5K／10.5K 分段時間驗證）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間（地墊動作量對官方通過時間互相關驗證，差 ≤ 1 秒，r20_clock_motion.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "5.5K",
-   "n_official": null,
-   "n_official_by_cat": null,
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "n_official": 33,
+   "n_official_by_cat": {
+    "11K": 33
+   },
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_P1",
    "race": "kaoji2026"
   },
@@ -685,12 +734,16 @@
     "clock_at_t0": 28168.0,
     "clock_at_t0_hms": "07:49:28.000",
     "offset_vs_filename": 0.0,
-    "note": "檔名時間（未校正：要等 5.5K／10.5K 分段時間驗證）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間（地墊動作量對官方通過時間互相關驗證，差 ≤ 1 秒，r20_clock_motion.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "5.5K",
-   "n_official": null,
-   "n_official_by_cat": null,
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "n_official": 23,
+   "n_official_by_cat": {
+    "21K": 2,
+    "11K": 21
+   },
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_P1",
    "race": "kaoji2026"
   },
@@ -711,12 +764,15 @@
     "clock_at_t0": 28468.0,
     "clock_at_t0_hms": "07:54:28.000",
     "offset_vs_filename": 0.0,
-    "note": "檔名時間（未校正：要等 5.5K／10.5K 分段時間驗證）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間（地墊動作量對官方通過時間互相關驗證，差 ≤ 1 秒，r20_clock_motion.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "5.5K",
-   "n_official": null,
-   "n_official_by_cat": null,
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "n_official": 5,
+   "n_official_by_cat": {
+    "11K": 5
+   },
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_P1",
    "race": "kaoji2026"
   },
@@ -737,12 +793,15 @@
     "clock_at_t0": 28769.0,
     "clock_at_t0_hms": "07:59:29.000",
     "offset_vs_filename": 0.0,
-    "note": "檔名時間（未校正：要等 5.5K／10.5K 分段時間驗證）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間（地墊動作量對官方通過時間互相關驗證，差 ≤ 1 秒，r20_clock_motion.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "5.5K",
-   "n_official": null,
-   "n_official_by_cat": null,
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "n_official": 3,
+   "n_official_by_cat": {
+    "11K": 3
+   },
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_P1",
    "race": "kaoji2026"
   },
@@ -763,12 +822,15 @@
     "clock_at_t0": 29068.0,
     "clock_at_t0_hms": "08:04:28.000",
     "offset_vs_filename": 0.0,
-    "note": "檔名時間（未校正：要等 5.5K／10.5K 分段時間驗證）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間（地墊動作量對官方通過時間互相關驗證，差 ≤ 1 秒，r20_clock_motion.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "5.5K",
-   "n_official": null,
-   "n_official_by_cat": null,
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "n_official": 2,
+   "n_official_by_cat": {
+    "11K": 2
+   },
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_P1",
    "race": "kaoji2026"
   },
@@ -789,12 +851,15 @@
     "clock_at_t0": 25891.0,
     "clock_at_t0_hms": "07:11:31.000",
     "offset_vs_filename": 0.0,
-    "note": "檔名時間（未校正：要等 5.5K／10.5K 分段時間驗證）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間（地墊動作量對官方通過時間互相關驗證，差 ≤ 1 秒，r20_clock_motion.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "10.5K",
-   "n_official": null,
-   "n_official_by_cat": null,
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "n_official": 11,
+   "n_official_by_cat": {
+    "21K": 11
+   },
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_P2",
    "race": "kaoji2026"
   },
@@ -815,12 +880,15 @@
     "clock_at_t0": 26191.0,
     "clock_at_t0_hms": "07:16:31.000",
     "offset_vs_filename": 0.0,
-    "note": "檔名時間（未校正：要等 5.5K／10.5K 分段時間驗證）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間（地墊動作量對官方通過時間互相關驗證，差 ≤ 1 秒，r20_clock_motion.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "10.5K",
-   "n_official": null,
-   "n_official_by_cat": null,
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "n_official": 46,
+   "n_official_by_cat": {
+    "21K": 46
+   },
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_P2",
    "race": "kaoji2026"
   },
@@ -841,12 +909,15 @@
     "clock_at_t0": 26490.0,
     "clock_at_t0_hms": "07:21:30.000",
     "offset_vs_filename": 0.0,
-    "note": "檔名時間（未校正：要等 5.5K／10.5K 分段時間驗證）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間（地墊動作量對官方通過時間互相關驗證，差 ≤ 1 秒，r20_clock_motion.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "10.5K",
-   "n_official": null,
-   "n_official_by_cat": null,
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "n_official": 64,
+   "n_official_by_cat": {
+    "21K": 64
+   },
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_P2",
    "race": "kaoji2026"
   },
@@ -867,12 +938,15 @@
     "clock_at_t0": 26790.0,
     "clock_at_t0_hms": "07:26:30.000",
     "offset_vs_filename": 0.0,
-    "note": "檔名時間（未校正：要等 5.5K／10.5K 分段時間驗證）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間（地墊動作量對官方通過時間互相關驗證，差 ≤ 1 秒，r20_clock_motion.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "10.5K",
-   "n_official": null,
-   "n_official_by_cat": null,
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "n_official": 48,
+   "n_official_by_cat": {
+    "21K": 48
+   },
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_P2",
    "race": "kaoji2026"
   },
@@ -893,12 +967,15 @@
     "clock_at_t0": 27090.0,
     "clock_at_t0_hms": "07:31:30.000",
     "offset_vs_filename": 0.0,
-    "note": "檔名時間（未校正：要等 5.5K／10.5K 分段時間驗證）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間（地墊動作量對官方通過時間互相關驗證，差 ≤ 1 秒，r20_clock_motion.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "10.5K",
-   "n_official": null,
-   "n_official_by_cat": null,
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "n_official": 73,
+   "n_official_by_cat": {
+    "21K": 73
+   },
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_P2",
    "race": "kaoji2026"
   },
@@ -919,12 +996,15 @@
     "clock_at_t0": 27391.0,
     "clock_at_t0_hms": "07:36:31.000",
     "offset_vs_filename": 0.0,
-    "note": "檔名時間（未校正：要等 5.5K／10.5K 分段時間驗證）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間（地墊動作量對官方通過時間互相關驗證，差 ≤ 1 秒，r20_clock_motion.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "10.5K",
-   "n_official": null,
-   "n_official_by_cat": null,
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "n_official": 81,
+   "n_official_by_cat": {
+    "21K": 81
+   },
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_P2",
    "race": "kaoji2026"
   },
@@ -945,12 +1025,15 @@
     "clock_at_t0": 27691.0,
     "clock_at_t0_hms": "07:41:31.000",
     "offset_vs_filename": 0.0,
-    "note": "檔名時間（未校正：要等 5.5K／10.5K 分段時間驗證）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間（地墊動作量對官方通過時間互相關驗證，差 ≤ 1 秒，r20_clock_motion.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "10.5K",
-   "n_official": null,
-   "n_official_by_cat": null,
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "n_official": 95,
+   "n_official_by_cat": {
+    "21K": 95
+   },
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_P2",
    "race": "kaoji2026"
   },
@@ -971,12 +1054,15 @@
     "clock_at_t0": 27991.0,
     "clock_at_t0_hms": "07:46:31.000",
     "offset_vs_filename": 0.0,
-    "note": "檔名時間（未校正：要等 5.5K／10.5K 分段時間驗證）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間（地墊動作量對官方通過時間互相關驗證，差 ≤ 1 秒，r20_clock_motion.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "10.5K",
-   "n_official": null,
-   "n_official_by_cat": null,
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "n_official": 72,
+   "n_official_by_cat": {
+    "21K": 72
+   },
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_P2",
    "race": "kaoji2026"
   },
@@ -997,12 +1083,15 @@
     "clock_at_t0": 28291.0,
     "clock_at_t0_hms": "07:51:31.000",
     "offset_vs_filename": 0.0,
-    "note": "檔名時間（未校正：要等 5.5K／10.5K 分段時間驗證）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間（地墊動作量對官方通過時間互相關驗證，差 ≤ 1 秒，r20_clock_motion.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "10.5K",
-   "n_official": null,
-   "n_official_by_cat": null,
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "n_official": 57,
+   "n_official_by_cat": {
+    "21K": 57
+   },
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_P2",
    "race": "kaoji2026"
   },
@@ -1023,12 +1112,15 @@
     "clock_at_t0": 28590.0,
     "clock_at_t0_hms": "07:56:30.000",
     "offset_vs_filename": 0.0,
-    "note": "檔名時間（未校正：要等 5.5K／10.5K 分段時間驗證）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間（地墊動作量對官方通過時間互相關驗證，差 ≤ 1 秒，r20_clock_motion.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "10.5K",
-   "n_official": null,
-   "n_official_by_cat": null,
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "n_official": 68,
+   "n_official_by_cat": {
+    "21K": 68
+   },
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_P2",
    "race": "kaoji2026"
   },
@@ -1049,12 +1141,15 @@
     "clock_at_t0": 28891.0,
     "clock_at_t0_hms": "08:01:31.000",
     "offset_vs_filename": 0.0,
-    "note": "檔名時間（未校正：要等 5.5K／10.5K 分段時間驗證）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間（地墊動作量對官方通過時間互相關驗證，差 ≤ 1 秒，r20_clock_motion.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "10.5K",
-   "n_official": null,
-   "n_official_by_cat": null,
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註；攝影機移動中，沒有計時線，只能輸出出現的號碼",
+   "n_official": 7,
+   "n_official_by_cat": {
+    "21K": 7
+   },
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註；攝影機移動中，沒有計時線，只能輸出出現的號碼",
    "camera": "kaoji_P2_moving",
    "race": "kaoji2026"
   },
@@ -1075,12 +1170,15 @@
     "clock_at_t0": 28931.0,
     "clock_at_t0_hms": "08:02:11.000",
     "offset_vs_filename": 0.0,
-    "note": "檔名時間（未校正：要等 5.5K／10.5K 分段時間驗證）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間（地墊動作量對官方通過時間互相關驗證，差 ≤ 1 秒，r20_clock_motion.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "10.5K",
-   "n_official": null,
-   "n_official_by_cat": null,
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "n_official": 11,
+   "n_official_by_cat": {
+    "21K": 11
+   },
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_P2m",
    "race": "kaoji2026"
   },
@@ -1101,12 +1199,15 @@
     "clock_at_t0": 29021.0,
     "clock_at_t0_hms": "08:03:41.000",
     "offset_vs_filename": 0.0,
-    "note": "檔名時間（未校正：要等 5.5K／10.5K 分段時間驗證）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間（地墊動作量對官方通過時間互相關驗證，差 ≤ 1 秒，r20_clock_motion.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "10.5K",
-   "n_official": null,
-   "n_official_by_cat": null,
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "n_official": 5,
+   "n_official_by_cat": {
+    "21K": 5
+   },
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_P2b",
    "race": "kaoji2026"
   },
@@ -1127,12 +1228,15 @@
     "clock_at_t0": 29191.0,
     "clock_at_t0_hms": "08:06:31.000",
     "offset_vs_filename": 0.0,
-    "note": "檔名時間（未校正：要等 5.5K／10.5K 分段時間驗證）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間（地墊動作量對官方通過時間互相關驗證，差 ≤ 1 秒，r20_clock_motion.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "10.5K",
-   "n_official": null,
-   "n_official_by_cat": null,
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "n_official": 26,
+   "n_official_by_cat": {
+    "21K": 26
+   },
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_P2b",
    "race": "kaoji2026"
   },
@@ -1153,12 +1257,15 @@
     "clock_at_t0": 29491.0,
     "clock_at_t0_hms": "08:11:31.000",
     "offset_vs_filename": 0.0,
-    "note": "檔名時間（未校正：要等 5.5K／10.5K 分段時間驗證）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間（地墊動作量對官方通過時間互相關驗證，差 ≤ 1 秒，r20_clock_motion.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "10.5K",
-   "n_official": null,
-   "n_official_by_cat": null,
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "n_official": 23,
+   "n_official_by_cat": {
+    "21K": 23
+   },
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_P2b",
    "race": "kaoji2026"
   },
@@ -1179,12 +1286,15 @@
     "clock_at_t0": 29791.0,
     "clock_at_t0_hms": "08:16:31.000",
     "offset_vs_filename": 0.0,
-    "note": "檔名時間（未校正：要等 5.5K／10.5K 分段時間驗證）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間（地墊動作量對官方通過時間互相關驗證，差 ≤ 1 秒，r20_clock_motion.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "10.5K",
-   "n_official": null,
-   "n_official_by_cat": null,
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "n_official": 11,
+   "n_official_by_cat": {
+    "21K": 11
+   },
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_P2b",
    "race": "kaoji2026"
   },
@@ -1205,12 +1315,15 @@
     "clock_at_t0": 30091.0,
     "clock_at_t0_hms": "08:21:31.000",
     "offset_vs_filename": 0.0,
-    "note": "檔名時間（未校正：要等 5.5K／10.5K 分段時間驗證）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間（地墊動作量對官方通過時間互相關驗證，差 ≤ 1 秒，r20_clock_motion.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "10.5K",
-   "n_official": null,
-   "n_official_by_cat": null,
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "n_official": 15,
+   "n_official_by_cat": {
+    "21K": 15
+   },
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_P2b",
    "race": "kaoji2026"
   },
@@ -1231,12 +1344,15 @@
     "clock_at_t0": 30390.0,
     "clock_at_t0_hms": "08:26:30.000",
     "offset_vs_filename": 0.0,
-    "note": "檔名時間（未校正：要等 5.5K／10.5K 分段時間驗證）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間（地墊動作量對官方通過時間互相關驗證，差 ≤ 1 秒，r20_clock_motion.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "10.5K",
-   "n_official": null,
-   "n_official_by_cat": null,
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "n_official": 7,
+   "n_official_by_cat": {
+    "21K": 7
+   },
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_P2b",
    "race": "kaoji2026"
   },
@@ -1257,12 +1373,15 @@
     "clock_at_t0": 30691.0,
     "clock_at_t0_hms": "08:31:31.000",
     "offset_vs_filename": 0.0,
-    "note": "檔名時間（未校正：要等 5.5K／10.5K 分段時間驗證）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間（地墊動作量對官方通過時間互相關驗證，差 ≤ 1 秒，r20_clock_motion.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "10.5K",
-   "n_official": null,
-   "n_official_by_cat": null,
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "n_official": 1,
+   "n_official_by_cat": {
+    "21K": 1
+   },
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_P2b",
    "race": "kaoji2026"
   },
@@ -1283,14 +1402,15 @@
     "clock_at_t0": 25822.0,
     "clock_at_t0_hms": "07:10:22.000",
     "offset_vs_filename": 0.0,
-    "note": "檔名時間＋比賽時鐘 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間＋計時看板 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "finish",
    "n_official": 1,
    "n_official_by_cat": {
     "6K": 1
    },
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_a",
    "race": "kaoji2026"
   },
@@ -1311,16 +1431,17 @@
     "clock_at_t0": 26122.0,
     "clock_at_t0_hms": "07:15:22.000",
     "offset_vs_filename": 0.0,
-    "note": "檔名時間＋比賽時鐘 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間＋計時看板 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "finish",
    "n_official": 20,
    "n_official_by_cat": {
+    "11K": 1,
     "6K": 12,
-    "4K": 7,
-    "11K": 1
+    "4K": 7
    },
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_a",
    "race": "kaoji2026"
   },
@@ -1341,15 +1462,16 @@
     "clock_at_t0": 26422.0,
     "clock_at_t0_hms": "07:20:22.000",
     "offset_vs_filename": 0.0,
-    "note": "檔名時間＋比賽時鐘 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間＋計時看板 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "finish",
    "n_official": 2,
    "n_official_by_cat": {
-    "6K": 1,
-    "11K": 1
+    "11K": 1,
+    "6K": 1
    },
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_a",
    "race": "kaoji2026"
   },
@@ -1370,16 +1492,17 @@
     "clock_at_t0": 26459.0,
     "clock_at_t0_hms": "07:20:59.000",
     "offset_vs_filename": 1.0,
-    "note": "檔名時間＋比賽時鐘 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間＋計時看板 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "finish",
    "n_official": 21,
    "n_official_by_cat": {
+    "11K": 2,
     "6K": 11,
-    "4K": 8,
-    "11K": 2
+    "4K": 8
    },
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_a",
    "race": "kaoji2026"
   },
@@ -1400,16 +1523,17 @@
     "clock_at_t0": 26759.0,
     "clock_at_t0_hms": "07:25:59.000",
     "offset_vs_filename": 0.0,
-    "note": "檔名時間＋比賽時鐘 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間＋計時看板 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "finish",
    "n_official": 68,
    "n_official_by_cat": {
+    "11K": 9,
     "6K": 25,
-    "4K": 34,
-    "11K": 9
+    "4K": 34
    },
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_a",
    "race": "kaoji2026"
   },
@@ -1430,16 +1554,17 @@
     "clock_at_t0": 27059.0,
     "clock_at_t0_hms": "07:30:59.000",
     "offset_vs_filename": 0.0,
-    "note": "檔名時間＋比賽時鐘 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間＋計時看板 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "finish",
-   "n_official": 101,
+   "n_official": 100,
    "n_official_by_cat": {
-    "4K": 45,
     "11K": 19,
-    "6K": 37
+    "6K": 36,
+    "4K": 45
    },
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_a",
    "race": "kaoji2026"
   },
@@ -1460,16 +1585,18 @@
     "clock_at_t0": 27359.0,
     "clock_at_t0_hms": "07:35:59.000",
     "offset_vs_filename": 0.0,
-    "note": "檔名時間＋比賽時鐘 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間＋計時看板 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "finish",
-   "n_official": 104,
+   "n_official": 115,
    "n_official_by_cat": {
-    "11K": 23,
-    "6K": 36,
-    "4K": 45
+    "21K": 1,
+    "11K": 26,
+    "6K": 39,
+    "4K": 49
    },
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_a",
    "race": "kaoji2026"
   },
@@ -1490,16 +1617,17 @@
     "clock_at_t0": 27659.0,
     "clock_at_t0_hms": "07:40:59.000",
     "offset_vs_filename": 1.0,
-    "note": "檔名時間＋比賽時鐘 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間＋計時看板 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "finish",
-   "n_official": 146,
+   "n_official": 147,
    "n_official_by_cat": {
-    "6K": 58,
     "11K": 33,
-    "4K": 55
+    "4K": 55,
+    "6K": 59
    },
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_a",
    "race": "kaoji2026"
   },
@@ -1520,16 +1648,17 @@
     "clock_at_t0": 27959.0,
     "clock_at_t0_hms": "07:45:59.000",
     "offset_vs_filename": 1.0,
-    "note": "檔名時間＋比賽時鐘 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間＋計時看板 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "finish",
-   "n_official": 160,
+   "n_official": 163,
    "n_official_by_cat": {
-    "11K": 47,
-    "4K": 51,
-    "6K": 62
+    "11K": 49,
+    "6K": 62,
+    "4K": 52
    },
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_a",
    "race": "kaoji2026"
   },
@@ -1550,17 +1679,18 @@
     "clock_at_t0": 28259.0,
     "clock_at_t0_hms": "07:50:59.000",
     "offset_vs_filename": 0.0,
-    "note": "檔名時間＋比賽時鐘 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間＋計時看板 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "finish",
-   "n_official": 172,
+   "n_official": 176,
    "n_official_by_cat": {
+    "21K": 4,
     "11K": 63,
-    "6K": 66,
-    "4K": 40,
-    "21K": 3
+    "6K": 68,
+    "4K": 41
    },
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_a",
    "race": "kaoji2026"
   },
@@ -1581,17 +1711,18 @@
     "clock_at_t0": 28559.0,
     "clock_at_t0_hms": "07:55:59.000",
     "offset_vs_filename": 0.0,
-    "note": "檔名時間＋比賽時鐘 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間＋計時看板 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "finish",
-   "n_official": 169,
+   "n_official": 180,
    "n_official_by_cat": {
-    "4K": 55,
+    "21K": 10,
+    "11K": 65,
     "6K": 42,
-    "11K": 63,
-    "21K": 9
+    "4K": 63
    },
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_a",
    "race": "kaoji2026"
   },
@@ -1612,17 +1743,18 @@
     "clock_at_t0": 28859.0,
     "clock_at_t0_hms": "08:00:59.000",
     "offset_vs_filename": 0.0,
-    "note": "檔名時間＋比賽時鐘 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間＋計時看板 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "finish",
-   "n_official": 145,
+   "n_official": 155,
    "n_official_by_cat": {
-    "11K": 65,
-    "6K": 44,
-    "4K": 23,
-    "21K": 13
+    "21K": 15,
+    "11K": 67,
+    "6K": 47,
+    "4K": 26
    },
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_a",
    "race": "kaoji2026"
   },
@@ -1643,17 +1775,18 @@
     "clock_at_t0": 29159.0,
     "clock_at_t0_hms": "08:05:59.000",
     "offset_vs_filename": 0.0,
-    "note": "檔名時間＋比賽時鐘 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間＋計時看板 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "finish",
-   "n_official": 208,
+   "n_official": 211,
    "n_official_by_cat": {
-    "6K": 66,
-    "11K": 101,
-    "21K": 23,
+    "21K": 26,
+    "11K": 100,
+    "6K": 67,
     "4K": 18
    },
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_a",
    "race": "kaoji2026"
   },
@@ -1674,17 +1807,18 @@
     "clock_at_t0": 29459.0,
     "clock_at_t0_hms": "08:10:59.000",
     "offset_vs_filename": 0.0,
-    "note": "檔名時間＋比賽時鐘 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間＋計時看板 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "finish",
-   "n_official": 60,
+   "n_official": 61,
    "n_official_by_cat": {
+    "21K": 16,
     "11K": 22,
-    "21K": 15,
     "6K": 12,
     "4K": 11
    },
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_a",
    "race": "kaoji2026"
   },
@@ -1705,17 +1839,18 @@
     "clock_at_t0": 29561.2,
     "clock_at_t0_hms": "08:12:41.200",
     "offset_vs_filename": 0.0,
-    "note": "檔名時間＋比賽時鐘 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間＋計時看板 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "finish",
-   "n_official": 102,
+   "n_official": 105,
    "n_official_by_cat": {
     "21K": 16,
     "11K": 50,
-    "6K": 24,
+    "6K": 27,
     "4K": 12
    },
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_b",
    "race": "kaoji2026"
   },
@@ -1736,17 +1871,18 @@
     "clock_at_t0": 29759.0,
     "clock_at_t0_hms": "08:15:59.000",
     "offset_vs_filename": 0.0,
-    "note": "檔名時間＋比賽時鐘 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間＋計時看板 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "finish",
-   "n_official": 144,
+   "n_official": 146,
    "n_official_by_cat": {
-    "6K": 45,
-    "21K": 27,
+    "21K": 28,
     "11K": 61,
+    "6K": 46,
     "4K": 11
    },
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_b",
    "race": "kaoji2026"
   },
@@ -1767,16 +1903,18 @@
     "clock_at_t0": 30059.0,
     "clock_at_t0_hms": "08:20:59.000",
     "offset_vs_filename": 0.0,
-    "note": "檔名時間＋比賽時鐘 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間＋計時看板 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "finish",
-   "n_official": 95,
+   "n_official": 100,
    "n_official_by_cat": {
-    "11K": 49,
-    "21K": 29,
-    "6K": 17
+    "21K": 30,
+    "11K": 50,
+    "6K": 19,
+    "4K": 1
    },
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_b",
    "race": "kaoji2026"
   },
@@ -1797,16 +1935,17 @@
     "clock_at_t0": 30359.0,
     "clock_at_t0_hms": "08:25:59.000",
     "offset_vs_filename": 0.0,
-    "note": "檔名時間＋比賽時鐘 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間＋計時看板 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "finish",
-   "n_official": 112,
+   "n_official": 113,
    "n_official_by_cat": {
+    "21K": 20,
     "11K": 72,
-    "21K": 19,
     "6K": 21
    },
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_b",
    "race": "kaoji2026"
   },
@@ -1827,17 +1966,18 @@
     "clock_at_t0": 30659.0,
     "clock_at_t0_hms": "08:30:59.000",
     "offset_vs_filename": 0.0,
-    "note": "檔名時間＋比賽時鐘 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間＋計時看板 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "finish",
-   "n_official": 88,
+   "n_official": 91,
    "n_official_by_cat": {
-    "21K": 26,
-    "6K": 5,
-    "11K": 54,
+    "21K": 25,
+    "11K": 57,
+    "6K": 6,
     "4K": 3
    },
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_b",
    "race": "kaoji2026"
   },
@@ -1858,16 +1998,17 @@
     "clock_at_t0": 30959.0,
     "clock_at_t0_hms": "08:35:59.000",
     "offset_vs_filename": 0.0,
-    "note": "檔名時間＋比賽時鐘 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間＋計時看板 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "finish",
    "n_official": 90,
    "n_official_by_cat": {
-    "11K": 54,
     "21K": 26,
+    "11K": 54,
     "6K": 10
    },
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_b",
    "race": "kaoji2026"
   },
@@ -1888,16 +2029,17 @@
     "clock_at_t0": 31259.0,
     "clock_at_t0_hms": "08:40:59.000",
     "offset_vs_filename": 1.0,
-    "note": "檔名時間＋比賽時鐘 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間＋計時看板 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "finish",
-   "n_official": 76,
+   "n_official": 80,
    "n_official_by_cat": {
     "21K": 39,
-    "11K": 35,
+    "11K": 39,
     "6K": 2
    },
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_b",
    "race": "kaoji2026"
   },
@@ -1918,16 +2060,17 @@
     "clock_at_t0": 31559.0,
     "clock_at_t0_hms": "08:45:59.000",
     "offset_vs_filename": 1.0,
-    "note": "檔名時間＋比賽時鐘 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間＋計時看板 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "finish",
-   "n_official": 72,
+   "n_official": 74,
    "n_official_by_cat": {
-    "21K": 33,
-    "11K": 38,
+    "21K": 34,
+    "11K": 39,
     "6K": 1
    },
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_b",
    "race": "kaoji2026"
   },
@@ -1948,7 +2091,7 @@
     "clock_at_t0": 31859.0,
     "clock_at_t0_hms": "08:50:59.000",
     "offset_vs_filename": 0.0,
-    "note": "檔名時間＋比賽時鐘 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間＋計時看板 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "finish",
    "n_official": 52,
@@ -1957,7 +2100,8 @@
     "11K": 21,
     "6K": 4
    },
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_b",
    "race": "kaoji2026"
   },
@@ -1978,16 +2122,17 @@
     "clock_at_t0": 32159.0,
     "clock_at_t0_hms": "08:55:59.000",
     "offset_vs_filename": 0.0,
-    "note": "檔名時間＋比賽時鐘 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間＋計時看板 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "finish",
    "n_official": 56,
    "n_official_by_cat": {
-    "11K": 15,
     "21K": 39,
+    "11K": 15,
     "6K": 2
    },
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_b",
    "race": "kaoji2026"
   },
@@ -2008,16 +2153,17 @@
     "clock_at_t0": 32459.0,
     "clock_at_t0_hms": "09:00:59.000",
     "offset_vs_filename": 0.0,
-    "note": "檔名時間＋比賽時鐘 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間＋計時看板 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "finish",
-   "n_official": 46,
+   "n_official": 47,
    "n_official_by_cat": {
-    "21K": 39,
+    "21K": 40,
     "11K": 5,
     "6K": 2
    },
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_b",
    "race": "kaoji2026"
   },
@@ -2038,15 +2184,16 @@
     "clock_at_t0": 32759.0,
     "clock_at_t0_hms": "09:05:59.000",
     "offset_vs_filename": 0.0,
-    "note": "檔名時間＋比賽時鐘 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間＋計時看板 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "finish",
-   "n_official": 36,
+   "n_official": 37,
    "n_official_by_cat": {
-    "11K": 3,
-    "21K": 33
+    "21K": 34,
+    "11K": 3
    },
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_b",
    "race": "kaoji2026"
   },
@@ -2067,7 +2214,7 @@
     "clock_at_t0": 33059.0,
     "clock_at_t0_hms": "09:10:59.000",
     "offset_vs_filename": 0.0,
-    "note": "檔名時間＋比賽時鐘 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間＋計時看板 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "finish",
    "n_official": 16,
@@ -2075,7 +2222,8 @@
     "21K": 14,
     "11K": 2
    },
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_b",
    "race": "kaoji2026"
   },
@@ -2096,7 +2244,7 @@
     "clock_at_t0": 33179.0,
     "clock_at_t0_hms": "09:12:59.000",
     "offset_vs_filename": 3.0,
-    "note": "檔名時間＋比賽時鐘 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間＋計時看板 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "finish",
    "n_official": 42,
@@ -2104,7 +2252,8 @@
     "21K": 38,
     "11K": 4
    },
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_b",
    "race": "kaoji2026"
   },
@@ -2125,15 +2274,16 @@
     "clock_at_t0": 33479.0,
     "clock_at_t0_hms": "09:17:59.000",
     "offset_vs_filename": 1.0,
-    "note": "檔名時間＋比賽時鐘 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間＋計時看板 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "finish",
-   "n_official": 30,
+   "n_official": 33,
    "n_official_by_cat": {
-    "21K": 28,
+    "21K": 31,
     "11K": 2
    },
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_b",
    "race": "kaoji2026"
   },
@@ -2154,15 +2304,16 @@
     "clock_at_t0": 33779.0,
     "clock_at_t0_hms": "09:22:59.000",
     "offset_vs_filename": 0.0,
-    "note": "檔名時間＋比賽時鐘 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間＋計時看板 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "finish",
-   "n_official": 25,
+   "n_official": 27,
    "n_official_by_cat": {
-    "21K": 23,
-    "11K": 2
+    "21K": 24,
+    "11K": 3
    },
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_b",
    "race": "kaoji2026"
   },
@@ -2183,14 +2334,15 @@
     "clock_at_t0": 34079.0,
     "clock_at_t0_hms": "09:27:59.000",
     "offset_vs_filename": 0.0,
-    "note": "檔名時間＋比賽時鐘 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間＋計時看板 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "finish",
-   "n_official": 28,
+   "n_official": 30,
    "n_official_by_cat": {
-    "21K": 28
+    "21K": 30
    },
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_b",
    "race": "kaoji2026"
   },
@@ -2211,7 +2363,7 @@
     "clock_at_t0": 34379.0,
     "clock_at_t0_hms": "09:32:59.000",
     "offset_vs_filename": 1.0,
-    "note": "檔名時間＋比賽時鐘 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間＋計時看板 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "finish",
    "n_official": 16,
@@ -2219,7 +2371,8 @@
     "21K": 15,
     "11K": 1
    },
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_b",
    "race": "kaoji2026"
   },
@@ -2240,14 +2393,15 @@
     "clock_at_t0": 34679.0,
     "clock_at_t0_hms": "09:37:59.000",
     "offset_vs_filename": 0.0,
-    "note": "檔名時間＋比賽時鐘 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間＋計時看板 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "finish",
    "n_official": 22,
    "n_official_by_cat": {
     "21K": 22
    },
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_b",
    "race": "kaoji2026"
   },
@@ -2268,14 +2422,15 @@
     "clock_at_t0": 34979.0,
     "clock_at_t0_hms": "09:42:59.000",
     "offset_vs_filename": 0.0,
-    "note": "檔名時間＋比賽時鐘 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間＋計時看板 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "finish",
-   "n_official": 20,
+   "n_official": 21,
    "n_official_by_cat": {
-    "21K": 20
+    "21K": 21
    },
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_b",
    "race": "kaoji2026"
   },
@@ -2296,14 +2451,16 @@
     "clock_at_t0": 35279.0,
     "clock_at_t0_hms": "09:47:59.000",
     "offset_vs_filename": 0.0,
-    "note": "檔名時間＋比賽時鐘 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間＋計時看板 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "finish",
-   "n_official": 19,
+   "n_official": 20,
    "n_official_by_cat": {
-    "21K": 19
+    "21K": 19,
+    "6K": 1
    },
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_b",
    "race": "kaoji2026"
   },
@@ -2324,14 +2481,15 @@
     "clock_at_t0": 35579.0,
     "clock_at_t0_hms": "09:52:59.000",
     "offset_vs_filename": 0.0,
-    "note": "檔名時間＋比賽時鐘 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間＋計時看板 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "finish",
-   "n_official": 15,
+   "n_official": 17,
    "n_official_by_cat": {
-    "21K": 15
+    "21K": 17
    },
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_b",
    "race": "kaoji2026"
   },
@@ -2352,14 +2510,15 @@
     "clock_at_t0": 35879.0,
     "clock_at_t0_hms": "09:57:59.000",
     "offset_vs_filename": 0.0,
-    "note": "檔名時間＋比賽時鐘 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間＋計時看板 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "finish",
    "n_official": 16,
    "n_official_by_cat": {
     "21K": 16
    },
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_b",
    "race": "kaoji2026"
   },
@@ -2380,14 +2539,15 @@
     "clock_at_t0": 36179.0,
     "clock_at_t0_hms": "10:02:59.000",
     "offset_vs_filename": 0.0,
-    "note": "檔名時間＋比賽時鐘 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間＋計時看板 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "finish",
    "n_official": 6,
    "n_official_by_cat": {
     "21K": 6
    },
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_b",
    "race": "kaoji2026"
   },
@@ -2408,14 +2568,15 @@
     "clock_at_t0": 36479.0,
     "clock_at_t0_hms": "10:07:59.000",
     "offset_vs_filename": 0.0,
-    "note": "檔名時間＋比賽時鐘 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間＋計時看板 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "finish",
    "n_official": 8,
    "n_official_by_cat": {
     "21K": 8
    },
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_b",
    "race": "kaoji2026"
   },
@@ -2436,14 +2597,15 @@
     "clock_at_t0": 36779.0,
     "clock_at_t0_hms": "10:12:59.000",
     "offset_vs_filename": 0.0,
-    "note": "檔名時間＋比賽時鐘 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間＋計時看板 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "finish",
-   "n_official": 6,
+   "n_official": 7,
    "n_official_by_cat": {
-    "21K": 6
+    "21K": 7
    },
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_b",
    "race": "kaoji2026"
   },
@@ -2464,14 +2626,15 @@
     "clock_at_t0": 37079.0,
     "clock_at_t0_hms": "10:17:59.000",
     "offset_vs_filename": 0.0,
-    "note": "檔名時間＋比賽時鐘 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間＋計時看板 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "finish",
    "n_official": 5,
    "n_official_by_cat": {
     "21K": 5
    },
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_b",
    "race": "kaoji2026"
   },
@@ -2492,14 +2655,15 @@
     "clock_at_t0": 37379.0,
     "clock_at_t0_hms": "10:22:59.000",
     "offset_vs_filename": 0.0,
-    "note": "檔名時間＋比賽時鐘 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間＋計時看板 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "finish",
-   "n_official": 21,
+   "n_official": 22,
    "n_official_by_cat": {
-    "21K": 21
+    "21K": 22
    },
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_b",
    "race": "kaoji2026"
   },
@@ -2520,14 +2684,15 @@
     "clock_at_t0": 37679.0,
     "clock_at_t0_hms": "10:27:59.000",
     "offset_vs_filename": 0.0,
-    "note": "檔名時間＋比賽時鐘 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間＋計時看板 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "finish",
    "n_official": 11,
    "n_official_by_cat": {
     "21K": 11
    },
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_b",
    "race": "kaoji2026"
   },
@@ -2548,14 +2713,15 @@
     "clock_at_t0": 37979.0,
     "clock_at_t0_hms": "10:32:59.000",
     "offset_vs_filename": 0.0,
-    "note": "檔名時間＋比賽時鐘 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
+    "note": "檔名時間＋計時看板 OCR 校正（r20_clock_sv.py）；官方「通過時間」也是時鐘時間 → 直接相減"
    },
    "checkpoint": "finish",
    "n_official": 5,
    "n_official_by_cat": {
     "21K": 5
    },
-   "note": "R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註",
+   "official_source": "樂活分段時間",
+   "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_b",
    "race": "kaoji2026"
   }

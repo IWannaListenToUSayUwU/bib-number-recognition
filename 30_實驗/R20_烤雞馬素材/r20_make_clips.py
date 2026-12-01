@@ -87,6 +87,7 @@ def plan():
         pieces = SPLIT.get(f, [(0, None, default_cam(cam, ft0))])
         for a, b, layer in pieces:
             b = dur if b is None else b
+            # P1、P2：用檔名時間（動作量互相關驗證：P1 差 0 秒、P2 差 0.5～1 秒，含地墊位置效應 → 不另外校正）
             off = offs.get(f) if cam == 'SV' else 0.0
             if cam == 'SV' and off is None: off = 0.0
             segs.append(dict(clip=f'kj{cam}_{hhmmss(ft0 + a)}', source=f, cam=cam, camera=layer, start_s=a, end_s=round(b, 3), dur_s=round(b - a, 3),
@@ -99,16 +100,31 @@ def plan():
             stable = s['dur_s'] >= 120 and s['camera'] not in NO_LINE and s['camera'] not in ('kaoji_P1a', 'kaoji_P2m')
             if stable: s['role'] = CYCLE[k % 4]; k += 1
             else: s['role'] = 'dev'
-    # 官方答案數：終點＝完賽時鐘時間落在片段內的人；5.5K、10.5K 要等分段時間（樂活報名網）
-    fin = list(csv.DictReader(open(os.path.join(HERE, '官方成績', '完賽成績.csv'), encoding='utf-8-sig')))
+    # 官方答案數：該檢查點的官方通過時間（樂活分段時間，時鐘時間）落在片段內的人。
+    # 沒有分段時間檔時，終點退回 RaceLog 完賽成績（到秒），P1、P2 留空。
+    sp = os.path.join(HERE, '官方成績', '分段時間.csv')
+    col = {'P1': 'p5_5K', 'P2': 'p10_5K', 'SV': 'finish'}
+    if os.path.exists(sp):
+        rows = list(csv.DictReader(open(sp, encoding='utf-8-sig')))
+        cat = {'21': '21K', '11': '11K', '6': '6K', '4': '4K'}
+        pts = {c: [(hms_s(r[k]), cat.get(r['km'], r['km'])) for r in rows if r.get(k)] for c, k in col.items()}
+        src = '樂活分段時間'
+    else:
+        fin = list(csv.DictReader(open(os.path.join(HERE, '官方成績', '完賽成績.csv'), encoding='utf-8-sig')))
+        pts = {'SV': [(float(r['finish_clock_s']), r['cat']) for r in fin]}; src = 'RaceLog 完賽成績'
     for s in segs:
-        if s['cam'] == 'SV':
-            a, b = s['clock_at_t0'], s['clock_at_t0'] + s['dur_s']
-            xs = [r for r in fin if a <= float(r['finish_clock_s']) < b]
-            s['n_official'] = len(xs); s['n_official_by_cat'] = dict(Counter(r['cat'] for r in xs))
+        a, b = s['clock_at_t0'], s['clock_at_t0'] + s['dur_s']
+        if s['cam'] in pts:
+            xs = [c for t, c in pts[s['cam']] if a <= t < b]
+            s['n_official'] = len(xs); s['n_official_by_cat'] = dict(Counter(xs)); s['official_source'] = src
         else:
             s['n_official'] = None; s['n_official_by_cat'] = None
     return segs
+
+
+def hms_s(x):
+    h, m, s = x.split(':'); return int(h) * 3600 + int(m) * 60 + float(s)
+
 
 
 def sha(p):
@@ -142,16 +158,17 @@ def register(segs):
                  n_sure=None, n_partial=None, used_in='R20（烤雞馬素材整理；尚未跑實驗）', role=s['role'],
                  line=None if s['camera'] in NO_LINE else s['camera'],
                  clock=dict(kind='wall_clock', clock_at_t0=s['clock_at_t0'], clock_at_t0_hms=clock(s['clock_at_t0']), offset_vs_filename=s['clock_offset'],
-                            note=('檔名時間＋比賽時鐘 OCR 校正（r20_clock_sv.py）' if s['cam'] == 'SV' else '檔名時間（未校正：要等 5.5K／10.5K 分段時間驗證）') +
+                            note=('檔名時間＋計時看板 OCR 校正（r20_clock_sv.py）' if s['cam'] == 'SV' else '檔名時間（地墊動作量對官方通過時間互相關驗證，差 ≤ 1 秒，r20_clock_motion.py）') +
                                  '；官方「通過時間」也是時鐘時間 → 直接相減'),
                  checkpoint=s['checkpoint'], n_official=s['n_official'], n_official_by_cat=s['n_official_by_cat'],
-                 note='R20 烤雞馬：答案用官方成績（終點＝RaceLog 完賽成績＋各組鳴槍時刻；5.5K、10.5K 待樂活分段時間），只評分，不做人工標註' +
+                 official_source=s.get('official_source'),
+                 note='R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註' +
                       ('；攝影機移動中，沒有計時線，只能輸出出現的號碼' if s['camera'] in NO_LINE else ''),
                  camera=s['camera'], race='kaoji2026')
         if s['clip'] in man['clips']:
             if man['clips'][s['clip']]['sha256'] != e['sha256']: raise SystemExit(f"{s['clip']} 已登記但 sha 不同，停止")
-            continue
-        man['clips'][s['clip']] = e
+            if man['clips'][s['clip']].get('race') != 'kaoji2026': raise SystemExit(f"{s['clip']} 不是 R20 的條目，停止")
+        man['clips'][s['clip']] = e   # R20 自己的條目：sha 相同時更新時鐘校正、答案數（片段內容不變）
     open(MANP, 'w', encoding='utf-8').write(json.dumps(man, ensure_ascii=False, indent=1))
     print('MANIFEST 片段數', len(man['clips']))
 
@@ -173,7 +190,7 @@ def main():
     agg = defaultdict(lambda: [0, 0.0, 0])
     for s in segs:
         a = agg[(s['cam'], s['role'])]; a[0] += 1; a[1] += s['dur_s']; a[2] += s['n_official'] or 0
-    for k in sorted(agg): print(k, f'{agg[k][0]} 段、{agg[k][1] / 60:.1f} 分鐘、終點官方 {agg[k][2]} 人')
+    for k in sorted(agg): print(k, f'{agg[k][0]} 段、{agg[k][1] / 60:.1f} 分鐘、官方通過 {agg[k][2]} 人')
     print('總計', len(segs), '段', round(sum(s['dur_s'] for s in segs) / 3600, 2), '小時')
 
 
