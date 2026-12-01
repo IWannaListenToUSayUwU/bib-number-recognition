@@ -22,6 +22,7 @@ OFFICIAL = os.path.join(R20, '官方成績', '分段時間.csv')
 OFFSETS = os.path.join(R20, '時間偏移.json')
 BIBS = os.path.join(ROOT, '10_程式', 'config', 'race', 'kaoji2026_bibs.txt')
 TAU, EDGE, FIT_WIN, NBOOT = 2.0, 5.0, 10.0, 2000
+FAR, PART_MIN, USEFUL = 5.0, 2, 10   # 假過線的範圍（秒）、部分號碼至少幾碼、「有用」的候選數上限
 COL = {'5.5K': 'p5_5K', '10.5K': 'p10_5K', 'finish': 'finish'}
 CAT = {'21': '21K', '11': '11K', '6': '6K', '4': '4K'}
 CAM = {'5.5K': 'P1', '10.5K': 'P2', 'finish': 'SV'}
@@ -56,11 +57,11 @@ def score_clip(c, e, events, official, offsets, roster):
     t0 = e['clock']['clock_at_t0']; dur = e['end_s'] - e['start_s']; cp = e['checkpoint']
     d = offsets.get(e['camera'], 0.0); a, b = t0 + EDGE, t0 + dur - EDGE
     offs = [(bib, t, cat) for bib, t, cat in official[cp] if a <= t < b]
-    sys_ev = []
+    sys_ev = []; guesses = []
     for r in events:
         if not r.get('t_cross'): continue
         t = t0 + float(r['t_cross']) - d
-        if a <= t < b: sys_ev.append((r.get('bib') or '', t))
+        if a <= t < b: sys_ev.append((r.get('bib') or '', t)); guesses.append((r.get('guess') or '').strip())
     pairs = sorted(((abs(t - to), i, j) for i, (bib, to, _) in enumerate(offs) for j, (sb, t) in enumerate(sys_ev) if sb == bib and abs(t - to) <= TAU))
     used_o, used_s, dts = set(), set(), []
     for dt, i, j in pairs:
@@ -71,9 +72,32 @@ def score_clip(c, e, events, official, offsets, roster):
     for j, (sb, t) in enumerate(sys_ev):
         if not sb or j in used_s: continue
         err['dup' if sb in matched_bibs else 'time' if sb in here else 'not_here' if sb in roster else 'not_in_roster'] += 1
+    # ── 過線／追蹤指標（不看號碼，2026-12-01 加）：官方通過和「任何」系統過線事件依時間一對一配對（|差| ≤ τ，時間差由小到大）
+    tp = sorted(((abs(t - to), i, j) for i, (_, to, _) in enumerate(offs) for j, (_, t) in enumerate(sys_ev) if abs(t - to) <= TAU))
+    co, cs = {}, {}
+    for dt, i, j in tp:
+        if i in co or j in cs: continue
+        co[i] = j; cs[j] = i
+    extra = sum(1 for j, (_, t) in enumerate(sys_ev) if j not in cs and any(abs(t - to) <= TAU for _, to, _ in offs))        # 碎片：附近的官方通過都已配過
+    false = sum(1 for j, (_, t) in enumerate(sys_ev) if j not in cs and not any(abs(t - to) <= FAR for _, to, _ in offs))    # 假過線：±FAR 秒內沒有任何官方通過
+    # ── 部分號碼指標（2026-12-01 加）：沒有定案號碼、但有讀到一部分（guess）的事件，配到的官方號碼是否相容、名單上有幾個候選
+    part = []
+    for j, (sb, t) in enumerate(sys_ev):
+        g = guesses[j]
+        if sb or len(g.replace('?', '')) < PART_MIN or j not in cs: continue
+        truth = offs[cs[j]][0]
+        part.append((compatible(g, truth), sum(1 for x in roster if compatible(g, x))))
     return dict(clip=c, cam=CAM[cp], camera=e['camera'], n_off=len(offs), found=len(used_o),
+                n_ev=len(sys_ev), det=len(co), extra=extra, false=false, part=part,
                 n_out=sum(1 for sb, _ in sys_ev if sb), correct=len(used_s), err=dict(err), dts=dts,
                 by_cat={k: [sum(1 for i, o in enumerate(offs) if o[2] == k and i in used_o), sum(1 for o in offs if o[2] == k)] for k in set(o[2] for o in offs)})
+
+
+def compatible(guess, bib):
+    """部分號碼和完整號碼相容嗎：有 '?' 時當成同長度的樣式（? 是任一碼）；沒有 '?' 時當成連續片段（OCR 只讀到中間幾碼，例：429 ⊂ 04297）。"""
+    if '?' in guess:
+        return len(guess) == len(bib) and all(g == '?' or g == x for g, x in zip(guess, bib))
+    return guess in bib
 
 
 def boot(rows, num, den, seed=0):
@@ -100,6 +124,18 @@ def summarize(rows):
                         time_err=dict(median_abs=round(st.median([abs(x) for x in dts]), 3), p90_abs=round(sorted(abs(x) for x in dts)[int(0.9 * (len(dts) - 1))], 3),
                                       mean_bias=round(st.mean(dts), 3)) if dts else None,
                         by_category={k: dict(found=f, n=n, rate=round(f / n, 3) if n else None) for k, (f, n) in sorted(cat.items())})
+        E = sum(r['n_ev'] for r in R); P = [x for r in R for x in r['part']]
+        res[cam]['crossing'] = dict(
+            detection_rate=round(sum(r['det'] for r in R) / N, 3) if N else None,
+            detection_ci95=boot(R, lambda r: r['det'], lambda r: r['n_off']) if N else None,
+            fragment_per_official=round(sum(r['extra'] for r in R) / N, 3) if N else None,
+            false_crossing_rate=round(sum(r['false'] for r in R) / E, 3) if E else None,
+            n_events=E, note='不看號碼：反映追蹤＋過線偵測。碎片＝附近官方通過都已配過的多餘事件；假過線＝±5 秒內沒有官方通過的事件')
+        res[cam]['partial'] = dict(
+            n=len(P), compatible_rate=round(sum(1 for ok, _ in P if ok) / len(P), 3) if P else None,
+            median_candidates=st.median([k for _, k in P]) if P else None,
+            useful_share=round(sum(1 for ok, k in P if ok and k <= USEFUL) / len(P), 3) if P else None,
+            note=f'沒有定案號碼、但讀到 ≥ {PART_MIN} 碼的事件（只算過線時間配得到官方通過的）；相容＝和真正號碼對得上；候選＝報名名單裡相容的號碼數；有用＝相容且候選 ≤ {USEFUL}')
     return res
 
 
