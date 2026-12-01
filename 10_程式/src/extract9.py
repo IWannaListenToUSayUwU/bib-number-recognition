@@ -52,6 +52,7 @@ def bhatt(a, b):
     return float(np.sqrt(max(0.0, 1 - np.sum(np.sqrt(a * b)))))
 
 MODELS = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'models')
+_OCR_CACHE = {}   # 參數 → RapidOCR 引擎（同一行程跑多段時重用，見 process）
 
 def process(frame_iter, fps=8, imgsz=960, min_h=100, top=0.22, bot=0.72, early_stop=3, hist_thr=0.45, jump_thr=0.8, bottom_ext=False, static_s=0.0, static_p=0.1, ocr_every=1, ocr_det_side=None, ocr_unclip=None, es_len=None,
             zone_line=None, zone_up=None, zone_down=None, stats=None, ocr_min_h=None, prep=None):
@@ -69,7 +70,11 @@ def process(frame_iter, fps=8, imgsz=960, min_h=100, top=0.22, bot=0.72, early_s
     ocr_gpu = os.environ.get('BIB_OCR_GPU') == '1'
     if ocr_gpu:
         kw.update({f'{m}_use_cuda': True for m in ('det', 'cls', 'rec')})
-    ocr = RapidOCR(**kw)
+    # 同一個行程跑多段時重用 OCR 引擎（2026-12-01）：GPU 版第一次用要暖機約 1 分鐘，每段重建就每段暖機一次（80 段多約 80 分鐘）。
+    # 引擎本身沒有跨段的狀態，重用不影響演算法。
+    key = tuple(sorted(kw.items()))
+    if key not in _OCR_CACHE: _OCR_CACHE[key] = RapidOCR(**kw)
+    ocr = _OCR_CACHE[key]
     def _prov(part):   # rapidocr 1.4：det／cls 的推論物件叫 infer、rec 叫 session；兩者裡面的 onnxruntime 工作階段都叫 session
         o = getattr(part, 'infer', None) or getattr(part, 'session')
         return o.session.get_providers()[0]

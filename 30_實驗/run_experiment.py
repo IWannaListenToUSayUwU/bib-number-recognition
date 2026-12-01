@@ -56,6 +56,13 @@ def main():
         if c not in man['clips']: die(f'{c} 不在 20_測試基準\\MANIFEST.json')
         vp = os.path.join(BENCH, 'clips', c + '.mp4')
         if not os.path.exists(vp) or sha(vp) != man['clips'][c]['sha256']: die(f'{c}.mp4 不存在或內容與 MANIFEST 不符（原始資料被改過）')
+    # 保留卷防護（第二期，2026-12-01）：role＝holdout 的片段平常不准跑；定版時加 --holdout 才跑，並記進曝光紀錄（只記日期、實驗、設定、片段，不記分數）
+    hold = [c for c in clips if man['clips'][c].get('role') == 'holdout']
+    if hold and '--holdout' not in sys.argv:
+        die(f'{len(hold)} 段是保留卷（holdout），平常不准跑：{hold[:5]}…。定版時才加 --holdout（規格.md 第 2 節）')
+    if hold:
+        with open(os.path.join(HERE, 'holdout_曝光紀錄.md'), 'a', encoding='utf-8') as fo:
+            fo.write(f"| {time.strftime('%Y-%m-%d %H:%M')} | {exp} | {cfgname} | {len(hold)} 段：{' '.join(hold)} |\n")
     E = dict(CFG['extract']); script = os.path.splitext(os.path.basename(E.pop('script')))[0]; fps = E.pop('fps')
     process = importlib.import_module(script).process
     ok = set(inspect.signature(process).parameters); ex = {k: v for k, v in E.items() if k in ok}
@@ -73,6 +80,15 @@ def main():
                 ocr_device='GPU' if ocr_gpu else 'CPU')
     if ocr_gpu:
         import onnxruntime; info['onnxruntime'] = onnxruntime.__version__
+    # 可重現性（第二期）：程式版本、套件版本、執行環境
+    import platform, subprocess
+    try: info['git_commit'] = subprocess.check_output(['git', 'rev-parse', '--short', 'HEAD'], cwd=ROOT, stderr=subprocess.DEVNULL).decode().strip()
+    except Exception: info['git_commit'] = os.environ.get('BIB_GIT_COMMIT')   # 雲端程式包沒有 .git → 由 run_cloud.sh 傳入
+    pk = {}
+    for m in ('torch', 'ultralytics', 'rapidocr_onnxruntime', 'onnxruntime', 'cv2', 'numpy'):
+        try: pk[m] = importlib.import_module(m).__version__
+        except Exception: pk[m] = None
+    info.update(packages=pk, python=platform.python_version(), host=platform.node(), os=platform.platform(), node=os.environ.get('BIB_NODE'))
     if layered:
         info['layered'] = {c: settings.summary(S) for c, S in LAY.items()}
         info['extract_args'] = {c: {k: v for k, v in settings.extract_kwargs(S).items() if k in ok} for c, S in LAY.items()}

@@ -12,4 +12,5 @@ git archive --format=tar.gz -o "$OUT" HEAD -- 10_程式/src 10_程式/config 10_
   20_測試基準/MANIFEST.json 20_測試基準/gt 20_測試基準/gt_crossing 20_測試基準/score.py 20_測試基準/score_v2.py 20_測試基準/scorecard.py \
   30_實驗/run_experiment.py
 if tar -tzf "$OUT" | grep -qiE '官方成績|xlsx|名單'; then echo "[停止] 程式包裡出現官方成績或名單，不能上傳"; rm -f "$OUT"; exit 3; fi
-echo "commit $(git rev-parse --short HEAD) → $OUT（$(du -h "$OUT" | cut -f1)）sha256 $(sha256sum "$OUT" | cut -c1-16)"
+git rev-parse --short HEAD > "$(dirname "$OUT")/code_commit.txt"   # 一起上傳到 /vault/bibproject/，run_info 會記
+echo "commit $(git rev-parse --short HEAD) → $OUT（$(du -h "$OUT" | cut -f1)）sha256 $(sha256sum "$OUT" | cut -c1-16)；另寫 code_commit.txt"
