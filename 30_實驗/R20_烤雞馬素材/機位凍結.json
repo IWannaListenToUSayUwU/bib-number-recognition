@@ -1,0 +1,15 @@
+{
+ "frozen": "2026-12-01",
+ "by": "使用者確認（看 dev 畫面的計時線確認圖）",
+ "note": "機位層檔案的 sha256；之後跑實驗前可比對，不一致代表被改過",
+ "sha256": {
+  "kaoji_P1a": "9f73c6b88ab6311353b96698fec57a3500dbf3efcb6b393234cacda49e97f7b2",
+  "kaoji_P1": "34db84395104fd5b5a36b19e581343954afc672e4648ba031f04e1332a002120",
+  "kaoji_P2": "f4eb9d3f1c4eaa5c4edb55b0b8b5ce817c5105c6173dc3afc1febe3581af396d",
+  "kaoji_P2m": "ead6191bd0d7bfaed02af3f81bbb87cd82a402c7716431fefdad5c5cf42bf756",
+  "kaoji_P2b": "44053340f77268b26ed87062c8f32e217676a12daa2e3ce3a517c5998acb405e",
+  "kaoji_SV_a": "72b4dd61a8f4618ec18977c6305a62a8ed0c163026d10ac45cebd576f012018f",
+  "kaoji_SV_b": "d87cd7f0186776146111485de7603acc0332b4750ade2b560967169ae40b795b",
+  "kaoji_P2_moving": "65d2b9c405b62aa27f95f631a383a9ce9e03774029841fe405e758120aee8833"
+ }
+}
