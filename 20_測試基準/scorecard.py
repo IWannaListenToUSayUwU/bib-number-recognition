@@ -9,10 +9,11 @@ r"""第一階段成績單（2026-11-24，R18）：固定 3 個測試集、固定
 新增版本：在 VERSIONS 加一筆（各測試集的 events.csv 位置）。"""
 import json, os, sys, glob
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
-sys.path.insert(0, HERE); sys.path.insert(0, os.path.join(ROOT, '30_實驗', 'R13_新機位讀號碼')); sys.path.insert(0, os.path.join(ROOT, '30_實驗', 'R17_最終魔王'))
+sys.path.insert(0, HERE); OLD = os.path.join(ROOT, '90_封存_第一期', '30_實驗')   # 第一期的實驗已搬進封存區（2026-12-01）；這份成績單只列第一期版本
+sys.path.insert(0, os.path.join(OLD, 'R13_新機位讀號碼')); sys.path.insert(0, os.path.join(OLD, 'R17_最終魔王'))
 import score_v2  # noqa: E402
 
-E = lambda *p: os.path.join(ROOT, '30_實驗', *p)
+E = lambda *p: os.path.join(OLD, *p)
 VERSIONS = {
     'v3.0': dict(corner=E('R14_三層設定', 'out', 'GLOBAL_v3_0'), finish=E('R13_新機位讀號碼', '檢查集', 'cons_color'), xinwu='frozen_v30g',
                  note='C、D：R14 GPU 端對端（CPU 文字辨識）；tpe2：R13 檢查集（v2.2 抽取＋cons_color 定案，R14 證實和 v3.0 抽取的 OCR 相同）；新屋：只跑了第 1 段（結構性原因必為 0）'),

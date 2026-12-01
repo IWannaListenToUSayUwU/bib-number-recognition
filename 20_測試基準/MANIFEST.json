@@ -12,7 +12,8 @@
    "used_in": "R04（v2 基準）",
    "role": "dev",
    "camera": "tpe_corner_AB",
-   "race": "tpe2022_full"
+   "race": "tpe2022_full",
+   "era": "第一期"
   },
   "tpe_B_1200": {
    "sha256": "36f9cfe29c4d42b5730a44599c32de04951ce91d5a8d7823ebb8422fccb817a1",
@@ -25,7 +26,8 @@
    "used_in": "R04（v2 基準）",
    "role": "dev",
    "camera": "tpe_corner_AB",
-   "race": "tpe2022_full"
+   "race": "tpe2022_full",
+   "era": "第一期"
   },
   "tpe_C_600": {
    "sha256": "593ee0ba8794078346c4c49c39d7f881dde4f69018fb14f6bcde9799feeb205b",
@@ -38,7 +40,8 @@
    "used_in": "R05–R08（調參用，已用多輪）",
    "role": "dev",
    "camera": "tpe_corner_CD",
-   "race": "tpe2022_full"
+   "race": "tpe2022_full",
+   "era": "第一期"
   },
   "tpe_D_1800": {
    "sha256": "5e042668d08e4ef0c10857b464a2b542000f9266970293fc7178487c2c44ed63",
@@ -51,7 +54,8 @@
    "used_in": "R05–R08（調參用，已用多輪）",
    "role": "dev",
    "camera": "tpe_corner_CD",
-   "race": "tpe2022_full"
+   "race": "tpe2022_full",
+   "era": "第一期"
   },
   "tpe2_A_3000": {
    "sha256": "74978aeae1ebd468b743a943eb64fca0fad992bace6533b432aaeac7f3ccc2ce",
@@ -67,7 +71,8 @@
    "line": "LINE_tpe2_v1",
    "note": "沒有舊式號碼正確答案；過線正確答案待標",
    "camera": "tpe2_finish",
-   "race": "tpe2022_full"
+   "race": "tpe2022_full",
+   "era": "第一期"
   },
   "tpe2_B_4200": {
    "sha256": "6cbe96f0b469679f0d580f2d9de0545b81e179274a38b740a84eedf0df4002fc",
@@ -83,7 +88,8 @@
    "line": "LINE_tpe2_v1",
    "note": "沒有舊式號碼正確答案；過線正確答案待標",
    "camera": "tpe2_finish",
-   "race": "tpe2022_full"
+   "race": "tpe2022_full",
+   "era": "第一期"
   },
   "tpe2_C_5400": {
    "sha256": "3e599d428c46d2021c7629865e34ee32906b0d6720af1190d0c435924594d19a",
@@ -99,7 +105,8 @@
    "line": "LINE_tpe2_v1",
    "note": "沒有舊式號碼正確答案；過線正確答案待標",
    "camera": "tpe2_finish",
-   "race": "tpe2022_full"
+   "race": "tpe2022_full",
+   "era": "第一期"
   },
   "tpe2t_2700": {
    "sha256": "306340cddf6d65fd0fb58887027913f5c55763af9d413fd6d122949fb07b077e",
@@ -115,7 +122,8 @@
    "line": "LINE_tpe2_v1",
    "note": "R13 調整集：答案用官方成績（號碼＋槍聲時間），不做人工標註；只用來調參數",
    "camera": "tpe2_finish",
-   "race": "tpe2022_full"
+   "race": "tpe2022_full",
+   "era": "第一期"
   },
   "tpe2t_3600": {
    "sha256": "0f310d6e4bcf6d86d9deb8fe42533ad8ca3ff51da164952b75bfff37ab1629db",
@@ -131,7 +139,8 @@
    "line": "LINE_tpe2_v1",
    "note": "R13 調整集：答案用官方成績（號碼＋槍聲時間），不做人工標註；只用來調參數",
    "camera": "tpe2_finish",
-   "race": "tpe2022_full"
+   "race": "tpe2022_full",
+   "era": "第一期"
   },
   "tpe2t_4800": {
    "sha256": "e54109e8b1508262d16c52129c7d86f7bdde2f615afcb84a197ad0a7f940c8f6",
@@ -147,7 +156,8 @@
    "line": "LINE_tpe2_v1",
    "note": "R13 調整集：答案用官方成績（號碼＋槍聲時間），不做人工標註；只用來調參數",
    "camera": "tpe2_finish",
-   "race": "tpe2022_full"
+   "race": "tpe2022_full",
+   "era": "第一期"
   },
   "tpe2t_5700": {
    "sha256": "2a4eab8a9dc55c1fc748cb4371701a66128c1ebd3c5b9df009cc78f06325efff",
@@ -163,7 +173,8 @@
    "line": "LINE_tpe2_v1",
    "note": "R13 調整集：答案用官方成績（號碼＋槍聲時間），不做人工標註；只用來調參數",
    "camera": "tpe2_finish",
-   "race": "tpe2022_full"
+   "race": "tpe2022_full",
+   "era": "第一期"
   },
   "tpej_1782": {
    "sha256": "51cf3084f2a5f10b411de12f273da01c919ca666a9f34ab698a92152e95c6072",
@@ -195,7 +206,8 @@
    },
    "note": "R19 轉角視窗：答案用官方成績（只評分），不做人工標註",
    "camera": "tpe_corner_CD",
-   "race": "tpe2022_full"
+   "race": "tpe2022_full",
+   "era": "第一期"
   },
   "tpe2j_3720": {
    "sha256": "12132e63a88f500547302a406049ad36f8cd023b9d5a8ed97283dbbcc48bcf85",
@@ -218,7 +230,8 @@
    "window": "P1",
    "note": "R19 終點視窗：答案用官方成績（只評分），不做人工標註",
    "camera": "tpe2_finish",
-   "race": "tpe2022_full"
+   "race": "tpe2022_full",
+   "era": "第一期"
   },
   "tpej_768": {
    "sha256": "d16a2b861cc144d13572a3f79769d9cb18486abf96459f668a83694ffbfdf366",
@@ -250,7 +263,8 @@
    },
    "note": "R19 轉角視窗：答案用官方成績（只評分），不做人工標註",
    "camera": "tpe_corner_CD",
-   "race": "tpe2022_full"
+   "race": "tpe2022_full",
+   "era": "第一期"
   },
   "tpe2j_2700": {
    "sha256": "f06d6a569d9305cf05df66d41d7ea0241bab97175e7b4ba6f97648b62612e97e",
@@ -273,7 +287,8 @@
    "window": "tune",
    "note": "R19 終點視窗：答案用官方成績（只評分），不做人工標註",
    "camera": "tpe2_finish",
-   "race": "tpe2022_full"
+   "race": "tpe2022_full",
+   "era": "第一期"
   },
   "tpej_1364": {
    "sha256": "2c754940ae6471398b70b6fc999ca115d1b34febbc09d87c290c6beec5962cfc",
@@ -305,7 +320,8 @@
    },
    "note": "R19 轉角視窗：答案用官方成績（只評分），不做人工標註",
    "camera": "tpe_corner_CD",
-   "race": "tpe2022_full"
+   "race": "tpe2022_full",
+   "era": "第一期"
   },
   "tpe2j_3300": {
    "sha256": "3d7cc297d7dcaa29957719efb0a465bb5d27951457f3cd6fc029c26792694afe",
@@ -328,7 +344,8 @@
    "window": "test",
    "note": "R19 終點視窗：答案用官方成績（只評分），不做人工標註",
    "camera": "tpe2_finish",
-   "race": "tpe2022_full"
+   "race": "tpe2022_full",
+   "era": "第一期"
   },
   "kjP1_064928": {
    "sha256": "50cb6863d04ac09ef54ceb60fb7ccb451659104e1eabe0d4162881b508ddf5b3",
@@ -357,7 +374,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_P1a",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjP1_065352": {
    "sha256": "f1e3f0ea2655fcba6f776ce5c03620d90ff7c048c3bcc64976d849b459866126",
@@ -386,7 +404,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_P1",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjP1_065428": {
    "sha256": "5fa3e5982b694d775031d010032e9b1a7d503007e640ff60f79710b6d93e2d29",
@@ -416,7 +435,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_P1",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjP1_065928": {
    "sha256": "9abe6f123d7a1321e5e7fce7558778c3de6d136f4c4439de3e9e75551db00980",
@@ -446,7 +466,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_P1",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjP1_070428": {
    "sha256": "31b7a984c823d68ac85169fa470a300bd616adfece0c53a24ea7c8cbacb44311",
@@ -476,7 +497,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_P1",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjP1_070928": {
    "sha256": "3f4b2a2a53a19fca47b9ca7409b73f4bec67f41b31c3f51abf57449fc4c78e75",
@@ -506,7 +528,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_P1",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjP1_071428": {
    "sha256": "917a9fd0cd1f631627f51b1f403f5e34bca74f2c1eb7e3796aaa714c647d07c4",
@@ -536,7 +559,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_P1",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjP1_071929": {
    "sha256": "1ae4e458b52762d2c0b9c2d5ca116f0991f226485dc593a39fa8e931f76337ed",
@@ -566,7 +590,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_P1",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjP1_072428": {
    "sha256": "774bd5a18cd504f162545fd4b194f70c670726bff48089e4c44a11db4321f7b4",
@@ -596,7 +621,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_P1",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjP1_072928": {
    "sha256": "60c19925f9aba8e96e095505e1453f72aebd3d461326bcedc707ed756247e994",
@@ -626,7 +652,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_P1",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjP1_073428": {
    "sha256": "b01dc939a0be1c1a9ed27073f466845388bab092739ef1a1ce73a0b40eb01ae0",
@@ -656,7 +683,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_P1",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjP1_073929": {
    "sha256": "a7edd8ac734e643a28afdee3f081b4052101cc3222daf024dd21aa5709473531",
@@ -686,7 +714,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_P1",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjP1_074429": {
    "sha256": "f22ea296e98e5a622ac241d334d714aab3476db7099619f18452d610ed389e4f",
@@ -715,7 +744,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_P1",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjP1_074928": {
    "sha256": "0e81698474bf3bb2fa248efc8f1fc5e013233db10300216281da4b1aa729cb72",
@@ -745,7 +775,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_P1",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjP1_075428": {
    "sha256": "17fc0c223b40dc85e036a4f454a0c17793d55c5bed1e7efadecb7228794cc119",
@@ -774,7 +805,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_P1",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjP1_075929": {
    "sha256": "e553bab9213de9d37c3a24b5d6754f105a9185803c25e8f03bdab63077ab6184",
@@ -803,7 +835,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_P1",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjP1_080428": {
    "sha256": "e9ba7ab1bedadbeeeccda0e3ae99db685f53ea8480be8283a8043f61ba0d0caa",
@@ -832,7 +865,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_P1",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjP2_071131": {
    "sha256": "36daebedf5bf31d31260e26652be481ec864bb0bf61a786de37efe46f7e00847",
@@ -861,7 +895,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_P2",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjP2_071631": {
    "sha256": "8e71e10167ae12d2caeeb161e5137d263a36777c56c3a8b9a01f05fd934bc8a6",
@@ -890,7 +925,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_P2",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjP2_072130": {
    "sha256": "30e916d1e4f5fc6f383dce12fb653c254c256c1f79a72feb3862d9e83c879229",
@@ -919,7 +955,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_P2",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjP2_072630": {
    "sha256": "9401eaf316aede99e4e6120d0ad41ead99845791d20aab94f7a0260d0528771b",
@@ -948,7 +985,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_P2",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjP2_073130": {
    "sha256": "231319649d71b6a7352a6830619a6f745f532641765d3da150d0eefdb87c15f8",
@@ -977,7 +1015,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_P2",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjP2_073631": {
    "sha256": "04f43ae74f7d7dd6f47a02644526fc69eff9246788cf766b5bef2df6c19f6cfe",
@@ -1006,7 +1045,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_P2",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjP2_074131": {
    "sha256": "728b1f2cdda17581e2ceec14424b59ff62a58c373cf8c83028aeef6cee321b86",
@@ -1035,7 +1075,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_P2",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjP2_074631": {
    "sha256": "8a2969008353de4796ed5392c6c17931efe3db7e2516cb0eb0d9e7076991a120",
@@ -1064,7 +1105,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_P2",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjP2_075131": {
    "sha256": "fdde79568f0cc4dc7f3107c21eb60fa43ef7581d19ec246b0408420f6bd152ea",
@@ -1093,7 +1135,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_P2",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjP2_075630": {
    "sha256": "291270be4c7f5c7475b0656667192d9ac5c4ace74759583418ffb404da666c07",
@@ -1122,7 +1165,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_P2",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjP2_080131": {
    "sha256": "13fbd8f1c55e8ac539f70aeed8b837c85846937ed839044420c65727b2ba4a06",
@@ -1151,7 +1195,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註；攝影機移動中，沒有計時線，只能輸出出現的號碼",
    "camera": "kaoji_P2_moving",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjP2_080211": {
    "sha256": "0be1afa66feb2abf8ff470a2733abfd2a824fe9e9b8a8078b5a894e6ba44ebe3",
@@ -1180,7 +1225,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_P2m",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjP2_080341": {
    "sha256": "3adacbb517d26cc7f18e2ac0df1602c56afccc2502bab5fe8dff79e45bb83ed6",
@@ -1209,7 +1255,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_P2b",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjP2_080631": {
    "sha256": "ecd333f6af700e6ae35f270e6ff9ecc390311e04a9cd8730109343a6c4043d6a",
@@ -1238,7 +1285,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_P2b",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjP2_081131": {
    "sha256": "5a471b404dc087741b138dc9562cbb5a673a3ff15870f3895d63d60d60556682",
@@ -1267,7 +1315,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_P2b",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjP2_081631": {
    "sha256": "5a48be02f4ba3b09f97da8698cf82cfe04ebaff4d779a8675c83c233c1fcea5d",
@@ -1296,7 +1345,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_P2b",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjP2_082131": {
    "sha256": "dca601c6ef828bdc894fcd804022df27c08b3e0ccc25b230299939139afd344d",
@@ -1325,7 +1375,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_P2b",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjP2_082630": {
    "sha256": "7f3dd40d2cc30fbfd181cb675c10896e25bf07d331bea084b2a4a8181a229b2e",
@@ -1354,7 +1405,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_P2b",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjP2_083131": {
    "sha256": "9524792e7fd61a16a4388145cabb520edef0bb9a700d85b34e691bc0549bdf0b",
@@ -1383,7 +1435,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_P2b",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjSV_071022": {
    "sha256": "23f9e9e26d5d4999fd839f2a79b192bc42b2684ddbd3e0778c90dd42df28b20c",
@@ -1412,7 +1465,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_a",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjSV_071522": {
    "sha256": "f826abb86e460694e9d672c952bc3e317a3a4151528a5df6c6b79042f4f802b5",
@@ -1443,7 +1497,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_a",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjSV_072022": {
    "sha256": "f9c4a48fbbe669828a0126aa6ccb191f4269501a8446ab7887e545a67a8a20a2",
@@ -1473,7 +1528,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_a",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjSV_072058": {
    "sha256": "36ab8226951c9e04aa737c556e9728d022e86306e9198c40bddf010bdf564d0c",
@@ -1504,7 +1560,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_a",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjSV_072559": {
    "sha256": "51b67e65c1fbfb02ee5a09cdce2581d6843947dfaaaddad0e6dd7afde293d27b",
@@ -1535,7 +1592,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_a",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjSV_073059": {
    "sha256": "85f6735bd7714819f0a94bd65f47e353b230fcedab1344ab82863190398be4b6",
@@ -1566,7 +1624,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_a",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjSV_073559": {
    "sha256": "07771e692f5b2124c06bfe82ecc1e026b52f83bec3f5ca658decba021ad98aa1",
@@ -1598,7 +1657,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_a",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjSV_074058": {
    "sha256": "3500d94c1b3f4b527c4dcd1476bc94435f63b72cad07dca4c657670fcab699b1",
@@ -1629,7 +1689,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_a",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjSV_074558": {
    "sha256": "f41dc4c70145ce0d8619f2c1ad23bd36504674f3655527d8df45ae89f888a614",
@@ -1660,7 +1721,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_a",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjSV_075059": {
    "sha256": "181abc462a18ab114207f746f36edd3c261c91663d4cd2a74551a60952badbed",
@@ -1692,7 +1754,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_a",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjSV_075559": {
    "sha256": "d0715bbfe41d046ff08ccc4c68de79e6f42a0d8e23b2cebcac527531057aa89f",
@@ -1724,7 +1787,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_a",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjSV_080059": {
    "sha256": "92c42426f736723e4350bfdda77ada77d9d391226c0340a5e36a18a5a38a26a4",
@@ -1756,7 +1820,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_a",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjSV_080559": {
    "sha256": "95c8f80e4ae6e1f2fb45a29cbd0f1d987ba8660f5057865bf85ba30e7a0d6fcb",
@@ -1788,7 +1853,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_a",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjSV_081059": {
    "sha256": "c44631a9d5be22513de8a797fa6f2b4d6422fc300b48c9bda627e14849e48474",
@@ -1820,7 +1886,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_a",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjSV_081241": {
    "sha256": "b891e9c815e355ab73536ad4dfc4943adb7a88017d93353f0c8d71b7a07c4473",
@@ -1852,7 +1919,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_b",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjSV_081559": {
    "sha256": "43600293a942e679d8a319932c5abd5c26ea072eed21dafbdeb8d862991abae3",
@@ -1884,7 +1952,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_b",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjSV_082059": {
    "sha256": "d9979477c8ef11b70fbc866ba4ce9d9f06433162be342182f86a484d76937738",
@@ -1916,7 +1985,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_b",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjSV_082559": {
    "sha256": "230c44bd0c07684588d13960440e4fcdffada74394e617f1e6e147ee6a0751a3",
@@ -1947,7 +2017,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_b",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjSV_083059": {
    "sha256": "4659a1fcee489922cf0924acf1612b82fb04686d201479c0b819396357da2363",
@@ -1979,7 +2050,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_b",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjSV_083559": {
    "sha256": "48e3d8d8294ab5f96ba4d0bf122aa7538c8dfe8290d9bd3bfda7e539fe3ed898",
@@ -2010,7 +2082,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_b",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjSV_084058": {
    "sha256": "31f4dedba13d22d5b83259a0a247442636430b8085d64b9f7669bdace02e2876",
@@ -2041,7 +2114,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_b",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjSV_084558": {
    "sha256": "34595d9f8c3d261cedc13389aa9447b8318d561773510f9dfbe90da6d1ea8e67",
@@ -2072,7 +2146,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_b",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjSV_085059": {
    "sha256": "32de7861a74c48415bf7829c8c657f16538d3d9b50fdef0e9b5d24e49b08d620",
@@ -2103,7 +2178,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_b",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjSV_085559": {
    "sha256": "0a5e318f331eb754fbf429c9a7e07141f4f52f7ce9d53c3bbf910438c156b2c8",
@@ -2134,7 +2210,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_b",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjSV_090059": {
    "sha256": "b7804f3204f2111b0cf47be5b531101ec81eae4034e291e3f556d2744b941282",
@@ -2165,7 +2242,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_b",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjSV_090559": {
    "sha256": "ca4441faf2ba358be6c8bfddfd33ed920ca1e7054b2e82a5c739a2ac64edf36b",
@@ -2195,7 +2273,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_b",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjSV_091059": {
    "sha256": "c5b2020a8ca97523b44f6ac0d9ac2a3ae6ff302127998d78b5ee6e7cb9e9e2f7",
@@ -2225,7 +2304,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_b",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjSV_091256": {
    "sha256": "4de3abd938aa2c0f1610d4e1210c1b04dc4510df806d22ce8c1288da8c462596",
@@ -2255,7 +2335,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_b",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjSV_091758": {
    "sha256": "88dcca7211f73991655e248a2738280052d3049aae05560c293545be700ebfc1",
@@ -2285,7 +2366,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_b",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjSV_092259": {
    "sha256": "b7c7a01d83b21df50345edad3fa5eca96ac6c3cb193c9a0ee5b56062d7f657c3",
@@ -2315,7 +2397,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_b",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjSV_092759": {
    "sha256": "68668b5f34c8e999051c77cea0fe63bef59e7ff0577945fac2c6c132055c0a00",
@@ -2344,7 +2427,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_b",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjSV_093258": {
    "sha256": "49b94541c60d0722fbc30d8fe5e8c5f01d1aebe7ec4f55d4d7b7d28cbdd01ba1",
@@ -2374,7 +2458,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_b",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjSV_093759": {
    "sha256": "51a2cf64d7b802bf95a251b81f13b5249fd9b33cd6fdc3ea3cdb9ab255836562",
@@ -2403,7 +2488,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_b",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjSV_094259": {
    "sha256": "c26d7591cce51f29c26507e4e042ec57e6e56f7ea980ea9ba786b48fd659eb8e",
@@ -2432,7 +2518,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_b",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjSV_094759": {
    "sha256": "8704e59053f673c9fbebe68e9007666d709a77319b54f02d31765a64f6c9ce94",
@@ -2462,7 +2549,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_b",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjSV_095259": {
    "sha256": "b14b95c6be12df895d44f55d6a20fa6bd507f87de94695dbed6fc1d9f442c019",
@@ -2491,7 +2579,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_b",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjSV_095759": {
    "sha256": "817ab263946e61a1ffcfdccbbf61fdfebf35444e9ba122602438d816e0ce1f6a",
@@ -2520,7 +2609,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_b",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjSV_100259": {
    "sha256": "f5f5cee907687f6d4dae0a565c6ff671f867c4136119024aa85c161e48ea06ac",
@@ -2549,7 +2639,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_b",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjSV_100759": {
    "sha256": "d8fd0c1ca60e9b7afdb9196715ab9520aa416ed71f70401dabc8a69d47b69544",
@@ -2578,7 +2669,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_b",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjSV_101259": {
    "sha256": "742e94cbf823497eda5fd3cc1a9a86f951762b35216226271e06a46370523cf3",
@@ -2607,7 +2699,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_b",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjSV_101759": {
    "sha256": "6e553e4a87a35ec7a5609d64f0e24172413371ab56ec8f3010fc2e50bd30c9cb",
@@ -2636,7 +2729,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_b",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjSV_102259": {
    "sha256": "00a63bb98c1667284933c12927262305937071d25dc53113e350a07ffe624a31",
@@ -2665,7 +2759,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_b",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjSV_102759": {
    "sha256": "a4bb6a3fbb9ea1bc04b3889c419072b3a3a3c4abb7ff9cfa2ef3dac3e4199197",
@@ -2694,7 +2789,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_b",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   },
   "kjSV_103259": {
    "sha256": "0e78e61a221cbfb023678f8d1a2207f2616fc7cf75836267e7e56181efa1d6f7",
@@ -2723,7 +2819,8 @@
    "official_source": "樂活分段時間",
    "note": "R20 烤雞馬：答案用官方成績（樂活報名網各檢查點通過時間：5.5K、10.5K、終點），只評分，不做人工標註",
    "camera": "kaoji_SV_b",
-   "race": "kaoji2026"
+   "race": "kaoji2026",
+   "era": "第二期"
   }
  },
  "crossing_gt": {
@@ -2752,5 +2849,6 @@
   "LINE_tpe_v1": "786564e3a382d18f360955d23e790693981e7d8de2544c33d90bf1ee98324111",
   "LINE_tpe2_v1": "0fbbf68ee79507573b05e334f85f28943fc47ff54f4e7d2274cb322d76dad241"
  },
- "note_layers": "2026-11-23 起每個片段記 camera（10_程式/config/camera/）和 race（10_程式/config/race/）；三層設定見 10_程式/config/README.md"
+ "note_layers": "2026-11-23 起每個片段記 camera（10_程式/config/camera/）和 race（10_程式/config/race/）；三層設定見 10_程式/config/README.md",
+ "note_era": "era：第一期＝R03～R19（臺北馬、新屋、國外影片，封存於 90_封存_第一期）；第二期＝2026-12-01 起（烤雞馬，雲端）。2026-12-01 新增此欄位，其他欄位與指紋不變。"
 }
