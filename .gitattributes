@@ -2,3 +2,5 @@
 *.bat text eol=crlf
 *.mp4 binary
 *.pt binary
+# 雲端（Linux）執行的腳本一律用 LF，避免 Windows 換行讓 bash 出錯
+*.sh text eol=lf
