@@ -32,6 +32,15 @@ def main():
     import torch
     if not torch.cuda.is_available(): die('偵測不到 CUDA GPU。請確認是在 bibread 環境執行，且 torch 是 CUDA 版。不准用 CPU 跑。')
     gpu = torch.cuda.get_device_name(0)
+    ocr_gpu = '--ocr-gpu' in sys.argv
+    if ocr_gpu:
+        # OCR 也上 GPU（R16）：onnxruntime 要是 GPU 版。Windows 本機的 GPU 版另裝在 BIB_ORT_GPU_PATH（R16：ort126），要在 import onnxruntime 之前放進 sys.path；
+        # 一定先 import torch（借用 torch 附的 CUDA／cuDNN）。找不到 CUDAExecutionProvider 就停，不准默默用 CPU。
+        if os.environ.get('BIB_ORT_GPU_PATH'): sys.path.insert(0, os.environ['BIB_ORT_GPU_PATH'])
+        import onnxruntime
+        if 'CUDAExecutionProvider' not in onnxruntime.get_available_providers():
+            die(f'--ocr-gpu 但 onnxruntime {onnxruntime.__version__} 沒有 CUDA（{onnxruntime.get_available_providers()}）。請裝 onnxruntime-gpu，或設 BIB_ORT_GPU_PATH。')
+        os.environ['BIB_OCR_GPU'] = '1'
     import settings
     layered = settings.is_layered(cfgname)
     cfgp = os.path.join(settings.CONF, 'global', cfgname + '.json') if layered else os.path.join(CFGDIR, cfgname + '.json')
@@ -60,7 +69,10 @@ def main():
         open(logp, 'a', encoding='utf-8').write(line + '\n')
     info = dict(exp=exp, config=cfgname, config_sha256=sha(cfgp), gpu=gpu, start=time.strftime('%Y-%m-%d %H:%M:%S'),
                 extract=script, aggregate=aggname, src_sha256={f: sha(os.path.join(SRC, f + '.py')) for f in {script, aggname, 'feat6', 'extract5', 'extract4', 'videoio'} if os.path.exists(os.path.join(SRC, f + '.py'))},
-                clips={c: man['clips'][c]['sha256'] for c in clips}, extract_args=ex, fps=fps)
+                clips={c: man['clips'][c]['sha256'] for c in clips}, extract_args=ex, fps=fps,
+                ocr_device='GPU' if ocr_gpu else 'CPU')
+    if ocr_gpu:
+        import onnxruntime; info['onnxruntime'] = onnxruntime.__version__
     if layered:
         info['layered'] = {c: settings.summary(S) for c, S in LAY.items()}
         info['extract_args'] = {c: {k: v for k, v in settings.extract_kwargs(S).items() if k in ok} for c, S in LAY.items()}

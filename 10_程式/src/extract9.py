@@ -64,7 +64,19 @@ def process(frame_iter, fps=8, imgsz=960, min_h=100, top=0.22, bot=0.72, early_s
         kw['det_limit_side_len'] = int(ocr_det_side)
     if ocr_unclip:
         kw['det_unclip_ratio'] = float(ocr_unclip)
+    # OCR 跑在 GPU（2026-12-01 起；R16 驗證快約 3 倍、讀數幾乎不變）：環境變數 BIB_OCR_GPU=1（run_experiment.py --ocr-gpu 會設）。
+    # 只影響速度、不影響演算法 → 不寫進全域設定。RapidOCR 找不到 CUDA 時會「默默退回 CPU」，所以這裡建好後檢查，沒用到 GPU 就停。
+    ocr_gpu = os.environ.get('BIB_OCR_GPU') == '1'
+    if ocr_gpu:
+        kw.update({f'{m}_use_cuda': True for m in ('det', 'cls', 'rec')})
     ocr = RapidOCR(**kw)
+    def _prov(part):   # rapidocr 1.4：det／cls 的推論物件叫 infer、rec 叫 session；兩者裡面的 onnxruntime 工作階段都叫 session
+        o = getattr(part, 'infer', None) or getattr(part, 'session')
+        return o.session.get_providers()[0]
+    ocr_dev = {m: _prov(getattr(ocr, f'text_{m}')) for m in ('det', 'cls', 'rec')}
+    if ocr_gpu and any(p != 'CUDAExecutionProvider' for p in ocr_dev.values()):
+        raise RuntimeError(f'BIB_OCR_GPU=1 但 OCR 沒有跑在 GPU：{ocr_dev}（onnxruntime 要裝 GPU 版，且和 torch 的 CUDA 版本相容）')
+    if stats is not None: stats['ocr_device'] = ocr_dev
     nf = 0; nocr = 0; nsplit = 0; nsmall = 0
     good = defaultdict(Counter)
     state = {}          # tid -> dict(vid, hist, box, t)
