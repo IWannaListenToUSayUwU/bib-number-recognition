@@ -33,6 +33,10 @@ def hms(x):
 
 def load_official():
     if not os.path.exists(OFFICIAL): sys.exit(f'找不到官方成績 {OFFICIAL}（只在本機，不在 git）')
+    import hashlib   # 答案凍結（2026-12-01）：答案檔被改過就停，避免拿不同答案比較
+    fz = json.load(open(os.path.join(R20, '答案凍結.json'), encoding='utf-8'))
+    if hashlib.sha256(open(OFFICIAL, 'rb').read().replace(b'\r\n', b'\n')).hexdigest() != fz['sha256']:
+        sys.exit('官方答案檔和凍結的指紋不同（答案被改過）→ 停止。見 30_實驗/R20_烤雞馬素材/答案凍結.json')
     out = {k: [] for k in COL}
     for r in csv.DictReader(open(OFFICIAL, encoding='utf-8-sig')):
         for cp, c in COL.items():
