@@ -1,0 +1,13 @@
+{
+ "schema": "layered_v1",
+ "camera": "kaoji_P2_moving",
+ "description": "烤雞馬 P2 正在移動攝影機的 40 秒（08:01:31–08:02:11，M0471_P2_080131 第 0–40 秒）：沒有固定計時線 → 不能算過線，只能輸出出現的號碼",
+ "frame": [
+  1280,
+  720
+ ],
+ "line": null,
+ "zone": null,
+ "clock": null,
+ "note": "R20 素材整理（2026-12-01）"
+}

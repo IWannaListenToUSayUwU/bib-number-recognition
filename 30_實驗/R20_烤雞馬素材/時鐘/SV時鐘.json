@@ -1,0 +1,416 @@
+{
+ "roi_a": [
+  325,
+  380,
+  1030,
+  1280
+ ],
+ "roi_b": [
+  322,
+  372,
+  1020,
+  1250
+ ],
+ "guns": {
+  "半馬": 23580,
+  "馬組": 23580,
+  "挑": 24000,
+  "戰": 24000,
+  "樂活": 24600,
+  "健走": 24600
+ },
+ "step_s": 20.0,
+ "note": "offset＝(時鐘上組別的鳴槍時刻＋時鐘顯示值) − (檔名開始時間＋檔案秒數)。時鐘只顯示到秒、取樣格不對齊跳秒 → 單格誤差 0～1 秒（中位數約 −0.5 秒代表檔名準）",
+ "offset_all_median": 0.0,
+ "n_read": 419,
+ "n": 623,
+ "files": {
+  "M0471_SV_20261025_071022.mp4": {
+   "n": 15,
+   "n_read": 15,
+   "offset_median": 0.0,
+   "offset_range": [
+    0.0,
+    0.0
+   ]
+  },
+  "M0471_SV_20261025_071522.mp4": {
+   "n": 15,
+   "n_read": 6,
+   "offset_median": 0.0,
+   "offset_range": [
+    0.0,
+    0.0
+   ]
+  },
+  "M0471_SV_20261025_072022.mp4": {
+   "n": 2,
+   "n_read": 1,
+   "offset_median": 0.0,
+   "offset_range": [
+    0.0,
+    0.0
+   ]
+  },
+  "M0471_SV_20261025_072058.mp4": {
+   "n": 15,
+   "n_read": 7,
+   "offset_median": 1.0,
+   "offset_range": [
+    1.0,
+    1.0
+   ]
+  },
+  "M0471_SV_20261025_072559.mp4": {
+   "n": 15,
+   "n_read": 3,
+   "offset_median": 0.0,
+   "offset_range": [
+    0.0,
+    0.0
+   ]
+  },
+  "M0471_SV_20261025_073059.mp4": {
+   "n": 15,
+   "n_read": 6,
+   "offset_median": 0.0,
+   "offset_range": [
+    0.0,
+    0.0
+   ]
+  },
+  "M0471_SV_20261025_073559.mp4": {
+   "n": 15,
+   "n_read": 5,
+   "offset_median": 0.0,
+   "offset_range": [
+    0.0,
+    0.0
+   ]
+  },
+  "M0471_SV_20261025_074058.mp4": {
+   "n": 15,
+   "n_read": 1,
+   "offset_median": 1.0,
+   "offset_range": [
+    1.0,
+    1.0
+   ]
+  },
+  "M0471_SV_20261025_074558.mp4": {
+   "n": 15,
+   "n_read": 3,
+   "offset_median": 1.0,
+   "offset_range": [
+    1.0,
+    1.0
+   ]
+  },
+  "M0471_SV_20261025_075059.mp4": {
+   "n": 15,
+   "n_read": 7,
+   "offset_median": 0.0,
+   "offset_range": [
+    0.0,
+    0.0
+   ]
+  },
+  "M0471_SV_20261025_075559.mp4": {
+   "n": 15,
+   "n_read": 8,
+   "offset_median": 0.0,
+   "offset_range": [
+    0.0,
+    0.0
+   ]
+  },
+  "M0471_SV_20261025_080059.mp4": {
+   "n": 15,
+   "n_read": 7,
+   "offset_median": 0.0,
+   "offset_range": [
+    0.0,
+    0.0
+   ]
+  },
+  "M0471_SV_20261025_080559.mp4": {
+   "n": 15,
+   "n_read": 1,
+   "offset_median": 0.0,
+   "offset_range": [
+    0.0,
+    0.0
+   ]
+  },
+  "M0471_SV_20261025_081059.mp4": {
+   "n": 15,
+   "n_read": 4,
+   "offset_median": 0.0,
+   "offset_range": [
+    0.0,
+    0.0
+   ]
+  },
+  "M0471_SV_20261025_081559.mp4": {
+   "n": 15,
+   "n_read": 11,
+   "offset_median": 0.0,
+   "offset_range": [
+    0.0,
+    0.0
+   ]
+  },
+  "M0471_SV_20261025_082059.mp4": {
+   "n": 15,
+   "n_read": 5,
+   "offset_median": 0.0,
+   "offset_range": [
+    0.0,
+    0.0
+   ]
+  },
+  "M0471_SV_20261025_082559.mp4": {
+   "n": 15,
+   "n_read": 7,
+   "offset_median": 0.0,
+   "offset_range": [
+    0.0,
+    0.0
+   ]
+  },
+  "M0471_SV_20261025_083059.mp4": {
+   "n": 15,
+   "n_read": 3,
+   "offset_median": 0.0,
+   "offset_range": [
+    0.0,
+    0.0
+   ]
+  },
+  "M0471_SV_20261025_083559.mp4": {
+   "n": 15,
+   "n_read": 6,
+   "offset_median": 0.0,
+   "offset_range": [
+    0.0,
+    0.0
+   ]
+  },
+  "M0471_SV_20261025_084058.mp4": {
+   "n": 15,
+   "n_read": 2,
+   "offset_median": 1.0,
+   "offset_range": [
+    1.0,
+    1.0
+   ]
+  },
+  "M0471_SV_20261025_084558.mp4": {
+   "n": 15,
+   "n_read": 7,
+   "offset_median": 1.0,
+   "offset_range": [
+    1.0,
+    1.0
+   ]
+  },
+  "M0471_SV_20261025_085059.mp4": {
+   "n": 15,
+   "n_read": 9,
+   "offset_median": 0.0,
+   "offset_range": [
+    0.0,
+    72000.0
+   ]
+  },
+  "M0471_SV_20261025_085559.mp4": {
+   "n": 15,
+   "n_read": 14,
+   "offset_median": 0.0,
+   "offset_range": [
+    0.0,
+    0.0
+   ]
+  },
+  "M0471_SV_20261025_090059.mp4": {
+   "n": 15,
+   "n_read": 12,
+   "offset_median": 0.0,
+   "offset_range": [
+    0.0,
+    0.0
+   ]
+  },
+  "M0471_SV_20261025_090559.mp4": {
+   "n": 15,
+   "n_read": 15,
+   "offset_median": 0.0,
+   "offset_range": [
+    0.0,
+    0.0
+   ]
+  },
+  "M0471_SV_20261025_091059.mp4": {
+   "n": 6,
+   "n_read": 6,
+   "offset_median": 0.0,
+   "offset_range": [
+    0.0,
+    0.0
+   ]
+  },
+  "M0471_SV_20261025_091256.mp4": {
+   "n": 15,
+   "n_read": 14,
+   "offset_median": 3.0,
+   "offset_range": [
+    3.0,
+    3.0
+   ]
+  },
+  "M0471_SV_20261025_091758.mp4": {
+   "n": 15,
+   "n_read": 14,
+   "offset_median": 1.0,
+   "offset_range": [
+    1.0,
+    1.0
+   ]
+  },
+  "M0471_SV_20261025_092259.mp4": {
+   "n": 15,
+   "n_read": 15,
+   "offset_median": 0.0,
+   "offset_range": [
+    0.0,
+    0.0
+   ]
+  },
+  "M0471_SV_20261025_092759.mp4": {
+   "n": 15,
+   "n_read": 13,
+   "offset_median": 0.0,
+   "offset_range": [
+    0.0,
+    0.0
+   ]
+  },
+  "M0471_SV_20261025_093258.mp4": {
+   "n": 15,
+   "n_read": 15,
+   "offset_median": 1.0,
+   "offset_range": [
+    1.0,
+    1.0
+   ]
+  },
+  "M0471_SV_20261025_093759.mp4": {
+   "n": 15,
+   "n_read": 15,
+   "offset_median": 0.0,
+   "offset_range": [
+    0.0,
+    0.0
+   ]
+  },
+  "M0471_SV_20261025_094259.mp4": {
+   "n": 15,
+   "n_read": 15,
+   "offset_median": 0.0,
+   "offset_range": [
+    0.0,
+    0.0
+   ]
+  },
+  "M0471_SV_20261025_094759.mp4": {
+   "n": 15,
+   "n_read": 14,
+   "offset_median": 0.0,
+   "offset_range": [
+    0.0,
+    0.0
+   ]
+  },
+  "M0471_SV_20261025_095259.mp4": {
+   "n": 15,
+   "n_read": 15,
+   "offset_median": 0.0,
+   "offset_range": [
+    0.0,
+    0.0
+   ]
+  },
+  "M0471_SV_20261025_095759.mp4": {
+   "n": 15,
+   "n_read": 15,
+   "offset_median": 0.0,
+   "offset_range": [
+    0.0,
+    0.0
+   ]
+  },
+  "M0471_SV_20261025_100259.mp4": {
+   "n": 15,
+   "n_read": 15,
+   "offset_median": 0.0,
+   "offset_range": [
+    0.0,
+    0.0
+   ]
+  },
+  "M0471_SV_20261025_100759.mp4": {
+   "n": 15,
+   "n_read": 14,
+   "offset_median": 0.0,
+   "offset_range": [
+    0.0,
+    0.0
+   ]
+  },
+  "M0471_SV_20261025_101259.mp4": {
+   "n": 15,
+   "n_read": 15,
+   "offset_median": 0.0,
+   "offset_range": [
+    0.0,
+    0.0
+   ]
+  },
+  "M0471_SV_20261025_101759.mp4": {
+   "n": 15,
+   "n_read": 15,
+   "offset_median": 0.0,
+   "offset_range": [
+    0.0,
+    0.0
+   ]
+  },
+  "M0471_SV_20261025_102259.mp4": {
+   "n": 15,
+   "n_read": 15,
+   "offset_median": 0.0,
+   "offset_range": [
+    0.0,
+    0.0
+   ]
+  },
+  "M0471_SV_20261025_102759.mp4": {
+   "n": 15,
+   "n_read": 14,
+   "offset_median": 0.0,
+   "offset_range": [
+    0.0,
+    0.0
+   ]
+  },
+  "M0471_SV_20261025_103259.mp4": {
+   "n": 15,
+   "n_read": 15,
+   "offset_median": 0.0,
+   "offset_range": [
+    0.0,
+    1.0
+   ]
+  }
+ }
+}

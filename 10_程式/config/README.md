@@ -17,6 +17,8 @@
 - `global\GLOBAL_v3_1.json`：**目前定版**（2026-11-24，R18）。內容是 v3.0 ＋ 追蹤門檻和讀字門檻分開（`extract9.py`：min_h 40、ocr_min_h 100）＋ 定案 `long_trim`（號碼前多印字的長讀數，取名單上唯一的 5 碼片段）。
 - `race\tpe2022_full.json`、`race\tpe2022_full_bibs.txt`：2022 臺北馬全馬（5 碼，7,811 個號碼，取自完賽者；真實部署要換成報名名單）。
 - `race\xinwu2026.json`、`race\xinwu2026_bibs.txt`：2026 新屋魚米之鄉（5 碼，10K＋21K 完賽者 3,315 個號碼，R17）。
+- `race\kaoji2026.json`、`race\kaoji2026_bibs.txt`：2026 虎馬烤雞馬拉松（樂活 M0471，5 碼，**報名名單** 3,058 個號碼，第一碼＝組別；R20）。
+- `camera\kaoji_*.json`：烤雞馬 P1（5.5K）、P2（10.5K 折返）、SV（終點）共 8 層（攝影機中途移動過 → 依時間分層，見 R20 計畫）；計時線是 Claude 估計的，未經使用者確認。
 - `camera\tpe_corner_CD.json`：第一支影片轉角機位（C、D）。`camera\tpe_corner_AB.json`：同一支影片 A、B（機位略不同、計時線未量，只能輸出出現的號碼）。
   `camera\tpe2_finish.json`：第二支影片終點線機位（含時鐘位置）。
   `camera\xinwu_finish.json`：新屋終點（960×720）。計時線是 Claude 依畫面估計的，使用者還沒確認。這個機位檔有覆寫過線參數（min_travel 10、decide_after 5）。
