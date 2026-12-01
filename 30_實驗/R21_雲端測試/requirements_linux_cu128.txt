@@ -1,0 +1,13 @@
+# R21 雲端（GPUtw RTX 5090，Blackwell）：PyTorch 要 CUDA 12.8 版（2.7 以上才支援 5090）；其他套件版本對齊本機 bibread（Python 3.11）
+# 安裝：uv pip install -r 這個檔 --extra-index-url https://download.pytorch.org/whl/cu128 --index-strategy unsafe-best-match
+torch==2.7.1+cu128
+torchvision==0.22.1+cu128
+ultralytics==8.4.210
+rapidocr-onnxruntime==1.4.4
+onnxruntime==1.31.1
+opencv-python-headless==4.11.0.86
+numpy==2.4.6
+lap==0.5.14
+shapely==2.2.0
+pyclipper==1.4.0
+imageio-ffmpeg==0.8.1
