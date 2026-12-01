@@ -1,5 +1,5 @@
 r"""R20：2026 虎馬第八屆全國烤雞馬拉松（樂活 M0471，2026-10-25，雲林高鐵站）的答案與比賽層。
-  1. 官方完賽成績：RaceLog（https://racelog.tw/event.php?id=112，四個組別頁）→ 只留 號碼、組別、性別、大會成績（槍聲時間），不存姓名。
+  1. 官方完賽成績：RaceLog（https://racelog.tw/event.php?id=112，四個組別頁）→ 只留 號碼、組別、性別、大會成績（槍聲時間），不存姓名（原始網頁也不存檔）。
      存 官方成績/完賽成績.csv（不上傳 GitHub）。加上各組鳴槍時刻（樂活報名網個人頁的「鳴槍」列）→ 完賽時鐘時間。
   2. 比賽層號碼名單：主辦單位報名名單 00_原始素材/Raw/烤雞馬名單.xlsx → 只取「號碼布」（不取身分證、姓名）→ 10_程式/config/race/kaoji2026_bibs.txt。
 用法：python 30_實驗/R20_烤雞馬素材/r20_official.py [--offline]（--offline：用已下載的 官方成績/racelog_*.html）"""
@@ -37,11 +37,11 @@ def clock(x):
 
 
 def fetch(cid):
+    # 原始網頁有跑者姓名 → 只在記憶體裡解析，不存檔（2026-12-01 起；之前存過的 racelog_*.html 要刪）
     p = os.path.join(OFF, f'racelog_{cid}.html')
-    if '--offline' not in sys.argv:
-        req = urllib.request.Request(f'https://racelog.tw/event.php?id=112&category={cid}&view=individual', headers={'User-Agent': 'Mozilla/5.0'})
-        open(p, 'wb').write(urllib.request.urlopen(req, timeout=60).read())
-    return open(p, encoding='utf-8').read()
+    if '--offline' in sys.argv: return open(p, encoding='utf-8').read()   # 舊檔還在時才用得到
+    req = urllib.request.Request(f'https://racelog.tw/event.php?id=112&category={cid}&view=individual', headers={'User-Agent': 'Mozilla/5.0'})
+    return urllib.request.urlopen(req, timeout=60).read().decode('utf-8')
 
 
 def main():

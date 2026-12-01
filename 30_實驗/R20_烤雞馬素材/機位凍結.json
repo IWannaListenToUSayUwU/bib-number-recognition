@@ -1,15 +1,16 @@
 {
  "frozen": "2026-12-01",
  "by": "使用者確認（看 dev 畫面的計時線確認圖）",
- "note": "機位層檔案的 sha256；之後跑實驗前可比對，不一致代表被改過",
+ "note": "機位層檔案內容的 sha256（換行先統一成 LF 再算：主工作目錄 checkout 會把 .json 轉成 CRLF，直接算檔案會對不上）；跑實驗前可比對，不一致代表被改過",
  "sha256": {
-  "kaoji_P1a": "9f73c6b88ab6311353b96698fec57a3500dbf3efcb6b393234cacda49e97f7b2",
-  "kaoji_P1": "34db84395104fd5b5a36b19e581343954afc672e4648ba031f04e1332a002120",
-  "kaoji_P2": "f4eb9d3f1c4eaa5c4edb55b0b8b5ce817c5105c6173dc3afc1febe3581af396d",
-  "kaoji_P2m": "ead6191bd0d7bfaed02af3f81bbb87cd82a402c7716431fefdad5c5cf42bf756",
-  "kaoji_P2b": "44053340f77268b26ed87062c8f32e217676a12daa2e3ce3a517c5998acb405e",
-  "kaoji_SV_a": "72b4dd61a8f4618ec18977c6305a62a8ed0c163026d10ac45cebd576f012018f",
-  "kaoji_SV_b": "d87cd7f0186776146111485de7603acc0332b4750ade2b560967169ae40b795b",
+  "kaoji_P1a": "82fe00fabfc69baad1563bdde77ac173375d86d1aef2c6470a2e3a6096b997a2",
+  "kaoji_P1": "f9b8ebb9c0f74616252752b91c93252096cb7d996893e3d05a7238129be40c86",
+  "kaoji_P2": "c1cc97fd9120edee3b0a4f984e2f8bd1383639b2da90322cc2e105132d5a002b",
+  "kaoji_P2m": "b832a5b0ab1469e4d35623d043be8dee6ecc75fb48a591f7008724a9b0c45251",
+  "kaoji_P2b": "b9ec0fc84b363368ad4eacf6f91e48639d295c63c824c46e6aac2c73631eae18",
+  "kaoji_SV_a": "d01a42778e203670ef455dfc53b9d3d8f514b0741d8b8220b56c9876e357af9e",
+  "kaoji_SV_b": "6a86d798022972a55a8c13442a960f67dc0a4ca667d2e14bcbffa8921b2264cf",
   "kaoji_P2_moving": "65d2b9c405b62aa27f95f631a383a9ce9e03774029841fe405e758120aee8833"
- }
+ },
+ "verify": "python -c \"import json,hashlib;d=json.load(open('30_實驗/R20_烤雞馬素材/機位凍結.json',encoding='utf-8'))['sha256'];print({k:hashlib.sha256(open(f'10_程式/config/camera/{k}.json','rb').read().replace(b'\r\n',b'\n')).hexdigest()==v for k,v in d.items()})\""
 }

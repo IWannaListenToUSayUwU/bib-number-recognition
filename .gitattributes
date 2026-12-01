@@ -4,3 +4,5 @@
 *.pt binary
 # 雲端（Linux）執行的腳本一律用 LF，避免 Windows 換行讓 bash 出錯
 *.sh text eol=lf
+# 雲端（Linux）用的套件清單也要 LF
+30_實驗/R21_雲端測試/*.txt text eol=lf
